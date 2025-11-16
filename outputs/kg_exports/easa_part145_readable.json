@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "document_type": "Commission Implementing Regulation",
+    "document_number": "2025/2293",
+    "title": "amending Implementing Regulation (EU) 2023/203 as regards the requirements applicable to organisations subject to a declaration and correcting Regulations (EU) No 1178/2011, (EU) No 748/2012, (EU) No 965/2012, (EU) No 139/2014, (EU) No 1321/2014, (EU) 2015/340, and Implementing Regulation (EU) 2017/373",
+    "date": "10 November 2025",
+    "application_date": "22 February 2026",
+    "binding_nature": "yes"
+  },
+  "nodes": {
+    "reg_2025_2293": {
+      "id": "reg_2025_2293",
+      "type": "regulation",
+      "content": "amending Implementing Regulation (EU) 2023/203 as regards the requirements applicable to organisations subject to a declaration and correcting Regulations (EU) No 1178/2011, (EU) No 748/2012, (EU) No 965/2012, (EU) No 139/2014, (EU) No 1321/2014, (EU) 2015/340, and Implementing Regulation (EU) 2017/373",
+      "legal_weight": "non_binding",
+      "legal_weight_score": 1,
+      "parent_id": null,
+      "children_ids": [],
+      "metadata": {
+        "weight_reasoning": "The provision text is a title or heading indicating the scope of the regulation, not a substantive legal obligation. It does not contain mandatory verbs or exemptions, and thus does not impose direct legal requirements. The legal weight is determined by the document type (Commission Implementing Regulation), but the specific text provided lacks enforceable content.",
+        "all_references": {
+          "regulations": [
+            "Implementing Regulation (EU) 2023/203",
+            "Regulation (EU) No 1178/2011",
+            "Regulation (EU) No 748/2012",
+            "Regulation (EU) No 965/2012",
+            "Regulation (EU) No 139/2014",
+            "Regulation (EU) No 1321/2014",
+            "Regulation (EU) 2015/340",
+            "Implementing Regulation (EU) 2017/373"
+          ],
+          "articles": [],
+          "annexes": [],
+          "external_documents": []
+        },
+        "document_type": "Commission Implementing Regulation",
+        "document_number": "2025/2293",
+        "title": "amending Implementing Regulation (EU) 2023/203 as regards the requirements applicable to organisations subject to a declaration and correcting Regulations (EU) No 1178/2011, (EU) No 748/2012, (EU) No 965/2012, (EU) No 139/2014, (EU) No 1321/2014, (EU) 2015/340, and Implementing Regulation (EU) 2017/373",
+        "date": "10 November 2025",
+        "application_date": "22 February 2026",
+        "binding_nature": "yes"
+      },
+      "mandatory_verbs": [],
+      "exemptions": [],
+      "references": [
+        "Implementing Regulation (EU) 2023/203",
+        "Regulation (EU) No 1178/2011",
+        "Regulation (EU) No 748/2012",
+        "Regulation (EU) No 965/2012",
+        "Regulation (EU) No 139/2014",
+        "Regulation (EU) No 1321/2014",
+        "Regulation (EU) 2015/340",
+        "Implementing Regulation (EU) 2017/373"
+      ],
+      "affected_entities": []
+    }
+  },
+  "statistics": {
+    "total_nodes": 1,
+    "weight_distribution": {
+      "non_binding": 1
+    },
+    "avg_weight_score": 1.0,
+    "node_types": {
+      "regulation": 1
+    }
+  }
+}

@@ -1,0 +1,1242 @@
+
+### **Translation Notes:**
+*   **MMD File:** This is the core document for an EASA Part-145 approved maintenance organisation.
+*   **Acronyms:**
+    *   **EASA:** European Union Aviation Safety Agency
+    *   **NAA:** National Aviation Authority (in this case, **Traficom** - the Finnish Transport and Communications Agency)
+    *   **MOE:** Maintenance Organisation Exposition (this document)
+    *   **HTA:** *Huoltotodisteen Antaja* (Certifying Staff / Certifying Mechanic)
+    *   **CAMO:** Continuing Airworthiness Management Organisation
+    *   **AD:** Airworthiness Directive
+    *   **SIB:** Safety Information Bulletin
+    *   **TC/STC:** Type Certificate / Supplemental Type Certificate
+*   Formatting has been preserved as much as possible. Text in `[square brackets]` indicates a field to be filled or a descriptive note.
+*   The term "Aircraft" is used throughout, though the original Finnish text sometimes uses "Ilma-alus" (Aircraft) and "Kone" (machine/aircraft) interchangeably.
+
+***
+
+# **Organisation Logo**
+
+**FI.145.9999**
+
+**PART-145**
+
+**MAINTENANCE ORGANISATION EXPOSITION**
+
+**Revision 18 / 3.11.2025**
+
+**CONTACT INFORMATION**
+
+ANONYYMI OY
+Lentoasemantie
+01530 Vantaa
++358 555 6767
+
+**Accountable Manager:**
+Johannes Johtaja
++358 555 1122
+[j.j@a.fi](mailto:j.j@a.fi)
+
+**Technical Manager**
+Anton Anonyymi
++358 123 456
+[a.a@a.fi](mailto:a.a@a.fi)
+
+## **TABLE OF CONTENTS**
+
+[AMENDMENT LIST 4](#_TOC_250115)
+[LIST OF EFFECTIVE PAGES 5](#_TOC_250114)
+[DEFINITIONS AND ABBREVIATIONS 5](#_TOC_250113)
+[PART 1: MANAGEMENT 6](#_TOC_250112)
+- 1. [Validity of the Approval 6](#_TOC_250111)
+  - [Statement by the Accountable Manager 6](#_TOC_250110)
+  - [Safety and Quality Policy 7](#_TOC_250109)
+  - [Management Personnel 7](#_TOC_250108)
+    - [Accountable Manager 7](#_TOC_250107)
+    - [Nominated Post Holder 7](#_TOC_250106)
+    - [Person Responsible for Quality 7](#_TOC_250105)
+    - [Deputy Arrangements 7](#_TOC_250104)
+  - [Duties and Responsibilities of Management Personnel 8](#_TOC_250103)
+    - [Accountable Manager 8](#_TOC_250102)
+    - [Technical Manager 8](#_TOC_250101)
+    - [Quality Manager 8](#_TOC_250100)
+  - [Organisation Chart 9](#_TOC_250099)
+  - [Certifying Staff and Support Staff 9](#_TOC_250098)
+  - [Available Work Force 9](#_TOC_250097)
+  - [General Description of Facilities 10](#_TOC_250096)
+    - [Base Maintenance Facilities 10](#_TOC_250095)
+    - [Permanent Line Maintenance Facilities 10](#_TOC_250094)
+    - [Temporary Line Maintenance Stations 10](#_TOC_250093)
+    - [Approval and Use of Line Maintenance Stations 10](#_TOC_250092)
+  - [Organisation's Maintenance Capabilities and Scope of Work 12](#_TOC_250091)
+    - [Organisation's Maintenance Capabilities and their Definition 12](#_TOC_250090)
+    - [Organisation's Scope of Work 13](#_TOC_250089)
+  - [Notification of Changes 14](#_TOC_250088)
+  - [Amendment Procedure of the Organisation Exposition 15](#_TOC_250087)
+
+[PART 2: MAINTENANCE PROCEDURES 16](#_TOC_250086)
+- 1. [Procedure for Assessment and Monitoring of Suppliers and Subcontractors 16](#_TOC_250085)
+  - [Inspection and Approval of Aircraft Parts, Equipment and Materials 16](#_TOC_250084)
+  - [Control of Aircraft Parts, Equipment and Materials 17](#_TOC_250083)
+    - [Classification 17](#_TOC_250082)
+    - [Identification 17](#_TOC_250081)
+    - [Storage 17](#_TOC_250080)
+    - [Release to Maintenance 18](#_TOC_250079)
+    - [Destruction (Mutilation) 18](#_TOC_250078)
+  - [Approval of Tools and Equipment 19](#_TOC_250077)
+    - [General 19](#_TOC_250076)
+    - [Approval of Replacement Tools/Equipment 19](#_TOC_250075)
+    - [Manufacture and Approval of Tools/Equipment 19](#_TOC_250074)
+  - [Maintenance and Calibration of Tools and Equipment 19](#_TOC_250073)
+    - [Registration and Identification of Tools and Equipment 19](#_TOC_250072)
+    - [Control of Calibrated Measuring Equipment 20](#_TOC_250071)
+    - [Acceptance of Measuring Equipment for Use 20](#_TOC_250070)
+  - [Use of Tools and Equipment (incl. Alternative Tools) 21](#_TOC_250069)
+  - [Cleanliness Standards of Maintenance Facilities 21](#_TOC_250068)
+  - [Maintenance Data, its Updating and Availability, and Link to TC Holder's Data 22](#_TOC_250067)
+  - [Repair Methods 23](#_TOC_250066)
+    - [Troubleshooting and Repair 23](#_TOC_250065)
+    - [Damage Repair 23](#_TOC_250064)
+  - [Compliance with Aircraft Maintenance Programme 24](#_TOC_250063)
+  - [Procedures for Mandatory Airworthiness Directives 24](#_TOC_250062)
+  - [Procedures for Optional Modifications 24](#_TTOC_250061)
+  - [Maintenance Planning, Work Cards and Work Stages 25](#_TOC_250060)
+    - [Maintenance Work Cards 25](#_TOC_250059)
+    - [Completion of Work Cards 25](#_TOC_250058)
+    - [Maintenance Planning 25](#_TOC_250057)
+    - [Maintenance Work Stages and Recording 26](#_TOC_250056)
+    - [Occasional Work Outside Approved Maintenance Stations 26](#_TOC_250055)
+  - [Control of Technical Records 27](#_TOC_250054)
+  - [REPAIR OR DEFERRAL OF DEFECTS FOUND DURING MAINTENANCE 27](#_TOC_250053)
+  - [Procedures for Issuing Certificates of Release to Service 28](#_TOC_250052)
+    - [Issuing a Certificate of Release to Service for Aircraft 28](#_TOC_250051)
+    - [Issuing a Certificate of Release to Service for Parts, Equipment or Components 29](#_TOC_250050)
+    - [Serviceable Removed Parts and Equipment 29](#_TOC_250049)
+  - [Maintenance Documentation Provided to the Operator 29](#_TOC_250048)
+  - [Reporting of Defects Affecting Airworthiness 30](#_TOC_250047)
+  - [Return of Unserviceable Aircraft Parts to Stock 31](#_TOC_250046)
+  - [Return of Unserviceable Parts to External Contract Partners 31](#_TOC_250045)
+  - [Control of Electronic Maintenance Records 31](#_TOC_250044)
+  - [Comparison of Workforce Resources and Maintenance Plan 31](#_TOC_250043)
+  - [Control of Critical Maintenance Tasks 31](#_TOC_250042)
+  - [Special Maintenance and Manufacturing Methods 33](#_TOC_250041)
+  - [Methods for Observation and Correction of Maintenance Errors 33](#_TOC_250040)
+  - [Shift/ Task Handover Procedures 34](#_TOC_250039)
+  - [Reporting of Inaccuracies or Errors in Maintenance Data 34](#_TOC_250038)
+  - [Production Planning Methods 34](#_TOC_250037)
+
+[PART L2: ADDITIONAL PROCEDURES FOR LINE MAINTENANCE 35](#_TOC_250036)
+[L2.1 Control of Aircraft Parts, Equipment, Tools, Supplies, etc. 35](#_TOC_250035)
+[L2.2 Procedures Related to Refuelling, De-icing, etc. in Line Maintenance 35](#_TOC_250034)
+[L2.3 Monitoring of Defects and Recurring Defects in Line Maintenance 35](#_TOC_250033)
+[L2.4 Procedure for Completing the Technical Log in Line Maintenance 35](#_TOC_250032)
+[L2.5 Procedures for Parts under Pool Agreements and Borrowed Parts 35](#_TOC_250031)
+[L2.6 Control of Unserviceable Parts/Equipment Removed from Aircraft 35](#_TOC_250030)
+[L2.7 Control of Critical Tasks and Error Correction Procedures 35](#_TOC_250029)
+
+[PART 3: QUALITY PROCEDURES 36](#_TOC_250028)
+- 1. [Quality System 36](#_TOC_250027)
+        - [Quality Assurance 36](#_TOC_250026)
+        - [Schedules 36](#_TOC_250025)
+        - [Reporting Procedures 37](#_TOC_250024)
+        - [Management Monitoring and Feedback System 37](#_TOC_250023)
+  - [Quality Audits of Methods and Aircraft 38](#_TOC_250022)
+  - [Audits and Corrective Actions 38](#_TOC_250021)
+    - [Audit 38](#_TOC_250020)
+    - [Corrective Actions 39](#_TOC_250019)
+    - [Handling of Findings Reported by the NAA 40](#_TOC_250018)
+  - [Qualification and Training Procedures for Certifying Staff and Support Staff 40](#_TOC_250017)
+    - [Qualification Procedures 40](#_TOC_250016)
+    - [Training Procedures 42](#_TOC_250015)
+    - [Arrangement of Type Training On-the-Job Training 43](#_TOC_250014)
+  - [Personnel Records 44](#_TOC_250013)
+  - [Quality Audit Personnel 44](#_TOC_250012)
+  - [Qualification of Inspectors 44](#_TOC_250011)
+  - [QUALIFICATION OF PERSONNEL 45](#_TOC_250010)
+  - [Management of Deviation Procedures for Aircraft and Equipment Maintenance 45](#_TOC_250009)
+  - [Management of Deviations from the Organisation's Procedures 46](#_TOC_250008)
+  - [SPECIAL WORK QUALIFICATIONS 46](#_TOC_250007)
+  - [Control of External Maintenance Teams 46](#_TOC_250006)
+  - [Human Factors Training Procedures 46](#_TOC_250005)
+  - [Assessment of Personnel Competence 47](#_TOC_250004)
+
+[PART 4: MAINTENANCE AGREEMENTS 48](#_TOC_250003)
+- 1. [Maintenance Contract Operators 48](#_TOC_250002)
+  - [Procedures and Paperwork to be Followed for OPS-Operator 48](#_TOC_250001)
+  - [Completion of OPS-Operator Documentation 48](#_TOC_250000)
+
+**PART 5: APPENDICES AND LISTS** **49-50**
+
+# **AMENDMENT LIST**
+
+| **Amendment** | **Date** | **Changed Pages and Items** | Approval Reference (NAA Dno or Tech. Manager) |
+| :--- | :--- | :--- | :--- |
+| 0 | 01.09.09 | New manual, new pages 1 - 49. | |
+| 1 | 10.03.10 | New pages: 1, 4, 5, 9, 13, 15, 28, 30, 43, 45 and Appendix List:<br><br>- Updated Commission Regulation (EU) 127/2010 to MOE procedures.<br><br>- Changed e.g., items HTAs, scope of work, indirect approval. | |
+| 2 | 09.08.10 | New pages: 1, 4-5, 9, 13 and Appendix 1. Added Cessna 525/525A<br><br>to scope of work. Updated HTA and human resource data. | |
+| 3 | 27.05.11 | New pages: 1-6, 8-9, 11-12, 14-16, 23-25, 28-29, 31, 38, 41-43,<br><br>47 and Appendix List. Updated human resource data (page 9) and HTAs and line maintenance stations (Appendix1). Clarified indirect approval procedure. Updated IH -> NAA. | |
+| 4 | 10.10.11 | New pages 1-6, 10, 15-19, 39, 42 and 43. Clarifications to procedure descriptions. | |
+| 5 | 01.09.12 | New pages 1-5, 7-11, 13-15, 17-18, 20, 23, 26-27, 33, 37-39, 43-<br><br>49 and Appendix 1. Clarifications to procedures (ref. EASA and NAA) | |
+| 6 | 15.05.14 | New pages 1, 4-5, 7, 9, 11-13, 14, 16, 17 19-20, 22, 24, 26, 30,<br><br>31, 35, 43-44, 46-49 and Appendix. Requirement updates up to EU 593/2012. Clarifications to procedures and updates to appendix data. | |
+| 7 | 01.09.15 | New pages 1,4,5,10 and 13. Line maintenance stations, Vantaa öljytie and Turku removed, also C14 Wipline removed from scope of work. | |
+| 8 | 27.06.16 | New pages 1, 4-5, 7-10, 13, 15, 17-18, 29-31, 33-35, 4, 46-49.<br><br>Updated APPENDIX 1. Requirement updates EU 1321/2014, EU 376/2014 and EU 2015/1536. Clarifications to procedures and updates to appendix data. | |
+| 9 | 19.08.16 | New pages 1, 4-5, 13, 29. EU 1321/2014 addition regarding C certifying staff. | |
+| 10 | 10.02.17 | New pages 1, 4-5, 10, 13. Main base changed to Helsinki-Vantaa, Helsinki-Malmi changed to a subsidiary base. Cessna 525/525A scope of work changed to base maintenance. | |
+| 11 | 10.01.18 | New pages 1,4,5,7 Updated APPENDIX 1 section 5.5 Auditor changed and HTA personnel added | |
+| 12 | 24.05.18 | New pages 1-5,9,11,17,27,30,31,32,34,37,38,43,44,46-49.<br><br>Support staff update, and voluntary reporting procedure. | |
+| 13 | 30.10.18 | New pages 1,4,5,6,7 Accountable Manager changed | |
+| 14 | 30.09.19 | New pages 1,4,5,6 and 7 Accountable Manager and CQM<br><br>changed | |
+| 15 | 19.01.21 | All pages, adding CL604 to scope of work, updating HTA list | |
+| 16 | 15.04.21 | All pages. Organisation name changed. Removed C172 and C180 from scope of work. Added C14 Landing Gear to scope of work. | |
+| 17 | 01.08.21 | All pages. Removed Helsinki-Malmi subsidiary base and removed C5 and C7 from scope of work. HTA list updated. | Traficom/9999999/ 05.00.18.01/2025 |
+| 18 | 17.01.22 | All pages. Added to scope of work on page 13. CL-600-2B16 12-month maintenance checks. | |
+
+# **LIST OF EFFECTIVE PAGES**
+
+| Page | Rev. | Date | Page | Rev. | Date | Page | Rev. | Date | Page | Rev. | Date |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | **18** | 3.11.2025 | 21 | **18** | 3.11.2025 | 41 | **18** | 3.11.2025 | | | |
+| 2 | **18** | 3.11.2025 | 22 | **18** | 3.11.2025 | 42 | **18** | 3.11.2025 | | | |
+| 3 | **18** | 3.11.2025 | 23 | **18** | 3.11.2025 | 43 | **18** | 3.11.2025 | | | |
+| 4 | **18** | 3.11.2025 | 24 | **18** | 3.11.2025 | 44 | **18** | 3.11.2025 | | | |
+| 5 | **18** | 3.11.2025 | 25 | **18** | 3.11.2025 | 45 | **18** | 3.11.2025 | | | |
+| 6 | **18** | 3.11.2025 | 26 | **18** | 3.11.2025 | 46 | **18** | 3.11.2025 | | | |
+| 7 | **18** | 3.11.2025 | 27 | **18** | 3.11.2025 | 47 | **18** | 3.11.2025 | | | |
+| 8 | **18** | 3.11.2025 | 28 | **18** | 3.11.2025 | 48 | **18** | 3.11.2025 | | | |
+| 9 | **18** | 3.11.2025 | 29 | **18** | 3.11.2025 | 49 | **18** | 3.11.2025 | | | |
+| 10 | **18** | 3.11.2025 | 30 | **18** | 3.11.2025 | \*(50) | **18** | 3.11.2025 | | | |
+| 11 | **18** | 3.11.2025 | 31 | **18** | 3.11.2025 | | | | | | |
+| 12 | **18** | 3.11.2025 | 32 | **18** | 3.11.2025 | | | | | | |
+| 13 | **18** | 3.11.2025 | 33 | **18** | 3.11.2025 | | | | | | |
+| 14 | **18** | 3.11.2025 | 34 | **18** | 3.11.2025 | | | | | | |
+| 15 | **18** | 3.11.2025 | 35 | **18** | 3.11.2025 | | | | | | |
+| 16 | **18** | 3.11.2025 | 36 | **18** | 3.11.2025 | | | | | | |
+| 17 | **18** | 3.11.2025 | 37 | **18** | 3.11.2025 | | | | | | |
+| 18 | **18** | 3.11.2025 | 38 | **18** | 3.11.2025 | | | | \*Information on appendices and lists at the end of the manual **(Appendix 1: Rev. 17 / 01.08.2021)** | | |
+| 19 | **18** | 3.11.2025 | 39 | **18** | 3.11.2025 | | | | |
+| 20 | **18** | 3.11.2025 | 40 | **18** | 3.11.2025 | | | | |
+| This manual has been reviewed to be compliant, where applicable, with EY Regulation No. 1321/2014, Annex II / Part-145 (26.11.2014) and its amendments. The manual is approved for use by the organisation once it has been approved according to MOE 1.11 procedure and the approval has been recorded in the amendment history.<br><br>Vantaa 3.11.2025, approved nominated post holder<br><br>Anton Anonyymi<br><br>![](data:image/jpeg;base64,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) | | | | | | | | | | | |
+
+## **DEFINITIONS AND ABBREVIATIONS**
+
+| AD | Airworthiness Directive |
+| :--- | :--- |
+| ECI | EASA Emergency Conformity Information Publication |
+| SIB | EASA Safety Information Bulletin Publication |
+| | |
+| NAA | Finnish Aviation Safety Authority / National Aviation Authority (NAA) = **Traficom**<br><br>is the so-called Competent Authority. |
+
+# **PART 1: MANAGEMENT**
+
+## **VALIDITY OF THE APPROVAL**
+
+The maintenance organisation ensures that the following approval conditions (145.A.90) are continuously met:
+
+- Operations are continuously conducted in accordance with Part-145 requirements,
+- EASA and NAA inspectors always have the right to inspect the organisation and its facilities,
+- The approval has not been transferred or revoked (a revoked approval is returned to the NAA),
+- Findings reported by the NAA (145.A.95c) are handled in a manner satisfactory to the NAA (more details in section 3.3.3).
+
+## **STATEMENT BY THE ACCOUNTABLE MANAGER**
+
+**STATEMENT**
+
+This exposition and its referenced documents define the organisation and procedures according to Part-145.A.70, upon which the Part-145 approval granted by the NAA is based. The undersigned has approved these procedures and, where applicable, they are followed when performing work or orders subject to the conditions of the Part-145 approval.
+
+I accept that these procedures do not remove the need to comply with new or amended regulations issued by the NAA from time to time, should these new or amended regulations conflict with these procedures.
+
+I understand that the NAA approves the organisation after ensuring that the procedures are followed and work quality is maintained. I also understand that the NAA reserves the right to temporarily prohibit the organisation from operating under the Part-145 approval, restrict the Part-145 approval, or revoke it entirely if it has evidence that the procedures are not followed or work quality is not maintained.
+
+Accountable Manager
+
+Johannes Johtaja
+
+## **SAFETY AND QUALITY POLICY**
+
+**COMMITMENT**
+
+The organisation is committed to maintaining and developing flight safety, operational efficiency, and consistent quality in accordance with the procedures and methods defined in this exposition. All activities take into account the principles and limitations of human factors and the primacy of safe operation.
+
+The maintenance organisation's personnel are committed to complying with approved procedures and regulations, as well as quality and safety standards. Additionally, the organisation's accountable management maintains an operational policy where every person in the organisation has the right and obligation to intervene in observed problems, errors, and hazardous situations, and to cooperate openly with quality auditors and aviation authorities.
+
+## **MANAGEMENT PERSONNEL**
+
+#### **Accountable Manager**
+
+Anonyymi Oy has appointed Johannes Johtaja as the Accountable Manager in accordance with Part-145.A.30a.
+
+#### **Nominated Post Holder**
+
+Anonyymi Oy has appointed Anton Anonyymi as the nominated post holder in accordance with Part-145.A.30b. The job title for this position is Technical Manager.
+
+#### **Person Responsible for Quality**
+
+Anonyymi Oy has appointed Mikko Mallikkas as the person responsible for quality in accordance with Part-145.A.30c. The job title for this position is Quality Manager. He is also responsible for the organisation's Compliance Monitoring Manager tasks.
+
+The Quality Manager is supported by contract auditor Tero Terävä, who performs the independent audits required by Part-145.A.65c1.
+
+#### **Deputy Arrangements**
+
+The Technical Manager acts as deputy for the Accountable Manager. HTA Tero Terävä acts as deputy for the Technical Manager. The Accountable Manager acts as deputy for the Quality Manager. During deputisation, only individual tasks are transferred; overall responsibility remains with the permanent holder of the position. The duration of a deputisation can be a maximum of six weeks at a time.
+
+## **DUTIES AND RESPONSIBILITIES OF MANAGEMENT PERSONNEL**
+
+#### **Accountable Manager**
+
+- - - - is responsible for the organisation's operations and approvals,
+            - is responsible for ensuring that maintenance can be financed and performed in accordance with standards,
+            - is responsible for the organisation's safety and quality policy,
+            - is responsible for reporting to the NAA and handling findings and actions,
+            - is ultimately responsible for handling all quality discrepancies and implementing corrective actions,
+            - is responsible for the communication with aviation authorities required for operations.
+
+#### **Technical Manager**
+
+- - - - is responsible for base, line, and component maintenance in their entirety (incl. contracts),
+            - is responsible for ensuring that maintenance is performed in accordance with approved standards and procedures,
+            - is responsible for maintaining the organisation's scope of work status and capabilities,
+            - is responsible for personnel training, qualifications, and adequacy for the assigned work,
+            - is responsible for training planning and monitoring,
+            - is responsible for arranging type training on-the-job training (3.15),
+            - supervises the use of trainees,
+            - is responsible for the adequacy, condition, and suitability of facilities and their approval for use,
+            - is responsible for the adequacy, condition, and control of maintenance, measuring, and workshop equipment,
+            - is responsible for the correctness of material procurement, handling, and release procedures,
+            - approves the organisation's own work instructions, maintenance instructions/lists, and forms,
+            - is responsible for the availability and currency of maintenance literature and instructions,
+            - is responsible for the obligations imposed on the organisation by AD and SIB publications and aviation regulations,
+            - is responsible for the maintenance of aircraft and component technical records and files,
+            - is responsible for the MOE (with reference documents) and its maintenance, amendment, and distribution,
+            - is responsible for obtaining and monitoring permits-to-fly,
+            - is responsible for handling safety observations and follow-up actions,
+            - is responsible for assessing and reporting defects affecting airworthiness,
+            - participates in quality audits and is responsible for implementing corrective actions for quality discrepancies,
+            - keeps the Accountable Manager updated on the organisation's operations and tasks,
+            - ensures appropriate communication with aviation authorities and customers related to his duties.
+
+#### **Quality Manager**
+
+- - - - is responsible for monitoring compliance with requirements,
+            - is responsible for the organisation's quality system and monitoring its feedback system,
+            - is responsible for preparing and implementing the quality plan (incl. quality training),
+            - is responsible for quality inspections and arranging audits,
+            - is responsible for arranging quality meetings (3.1.2c),
+            - is responsible for monitoring corrective actions and, if necessary, expediting their implementation,
+            - keeps the organisation's post holders informed of quality obligations and deadlines,
+            - is responsible for assessing personnel competence (3.14),
+            - grants personnel qualifications and authorisations,
+            - is responsible for personnel qualification and training documents and the personnel register,
+            - maintains contact with aviation authorities on general matters related to his field,
+            - is responsible for presenting and archiving quality activity documents.
+
+## **ORGANISATION CHART**
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAS4AAABdCAYAAADbgYuYAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB3ElEQVR4nO3XO2rDABBF0bExwZ8UQgaX2pO7LM+78iok1AicQnGaBNzESSrx4JxqylddmFVV3QsgyOb7aJpmXHIIwG/GcWyqvsLVtu3Q9/1x2UkAzx2Px34Yhna99BCA/xIuII5wAXGEC4gjXEAc4QLiCBcQZ1NVNc/zepqmt8PhsPQegB+dz+eXy+VSq6q67/f76Xq9HrquW3oXwFO73c6rCOQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxhAuII1xAHOEC4ggXEEe4gDjCBcQRLiCOcAFxBtYf3S5Z6h3uAAAAAElFTkSuQmCC)![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYMAAAB0CAYAAABnhF4HAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACQElEQVR4nO3cMWobYRhF0avYjFUGvAQzhQYtwlvxJryQbMYbsaViSJlSfRgIShEUZPeRID6ne93XXfhhZlUdA+BT+3LtAwC4PjEAoNvzMQzDMo7jfK1jALiMeZ7HZVmG034Xg4eHh++vr6/by58FwCVN07Tb7/eb0/ZMBIAYACAGACQGACQGACQGAPThO4PD4XA/z/O3cRw7Hv/8smi1Wl3lMAD+naenp/vn5+e/e9XZj+rW6/XPl5eX9ePjoxgA/Mfe3t5+brfb9Wl7JgJADAAQAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwASAwCq2/Nxc3Pz6+7u7se1jgHgMg6Hw9fzvaqOp7HZbPa73W66+FUAXNQ0Tbv9fr85bc9EAIgBAGIAQGIAQGIAQGIAQGIAQB++MxiGYRnHcb7iPQBcwDzP47Isw2m/iwEAn5NnIgDEAID6Dc+BQbKTbSATAAAAAElFTkSuQmCC)![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAkYAAABeCAYAAADGx9uzAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACcklEQVR4nO3dMcoaURSG4TvhH7D7CYF0Wsg0zipcTDYguIgswiarcCczzWBnK0GbwBSTIp9BF5AxJM/Tne6ULxy4tyqlTAUAgPLh1QsAAPwthBEAQLw9DnVdj03TDK9aBgBgTsMwNOM41vf5KYyaphm6rmvnXwsAYH5t23Z932/us1MaAEAIIwCAEEYAACGMAABCGAEAhDACAAhhBAAQT+8YXS6Xj6fT6et6vS7T9OsLtaqqXrIYAMCfttvtPu/3+3K9XksppVTl4RPZxWLx43g8LrbbrTACAP550zSV5XJZzudzKcUpDQDgN2EEABDCCAAghBEAQAgjAIAQRgAAIYwAAEIYAQCEMAIACGEEABDCCAAghBEAQAgjAIAQRgAAIYwAAEIYAQCEMAIACGEEABDCCAAghBEAQAgjAIAQRgAAIYwAAEIYAQCEMAIACGEEABDCCAAghBEAQAgjAIAQRgAAIYwAAEIYAQCEMAIACGEEABDCCAAghBEAQAgjAIAQRgAAIYwAAEIYAQCEMAIACGEEABDCCAAghBEAQAgjAIAQRgAAIYwAAEIYAQCEMAIACGEEABDCCAAghBEAQAgjAIAQRgAAIYwAAEIYAQCEMAIACGEEABDCCAAghBEAQAgjAIAQRgAAIYwAAEIYAQCEMAIACGEEABDCCAAghBEAQAgjAIAQRgAAIYwAAEIYAQCEMAIACGEEABDCCAAghBEAQAgjAIAQRgAAIYwAAEIYAQCEMAIACGMAABCGAEAhDACAAhhBAAQwggAIIQRAEA8vWNU1/XYNM3wwn0AAGYzDEMzjmN9n5/CCADgf+aUBgAQwggAIH4CTuBI62gRyAEAAAAASUVORK5CYII=)![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATMAAABdCAYAAADJ0YHAAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB0UlEQVR4nO3bMYoiURhG0VeNdGBUlOC+zGZ5blCprOlAncSBTm0GCi/nRC/8ogt/8KYxxmMAvLndv8c8z+uWQwB+Y13XeYxnzJZluV4ul8O2kwBedzgcLtfrdfnYegjA/yBmQIKYAQliBiSIGZAgZkCCmAEJuzHG+P7+/nw8Hn+madp6D8BLTqfT5/l8HtN4fme63+9DzIB3tN/vnZlAg5gBCWIGJIgZkCBmQIKYAQliBiSIGZAgZkCCmAEJYgYkiBmQIGZAgpgBCWIGJIgZkCBmQIKYAQliBiSIGZAgZkCCmAEJYgYkiBmQIGZAgpgBCWIGJIgZkCBmQIKYAQliBiSIGZAgZkCCmAEJYgYkiBmQIGZAgpgBCWIGJIgZkCBmQIKYAQliBiSIGZAgZkCCmAEJYgYkiBmQIGZAgpgBCWIGJIgZkCBmQIKYAQliBiSIGZAgZkCCmAEJYgYkiBmQIGZAgpgBCWIGJIgZkCCmAEJYgYkiBmQIGZAgZkCCmAEJux/v+2YrAH7pdrt9jPGM2bIs12maDttOAnjd8Xi8fH19Lc5MIEHMgAQxAxLEDEgQMyBBzIAEMQMSpjHGY4wx5nleN94C8LJ1XecxfsQM4J39BXpuKlGGtK7uAAAAAElFTkSuQmCC)![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtwAAABeCAYAAAAQTsOTAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACsElEQVR4nO3cIa7bQBiF0XEV6zkkuAsYYiu4OLvOSmITs4LwoEgGLnLV0Kq3VqJz2GU//MBomlLKWgAAgIhvex8AAACfTHADAEDQ4c/Rtu1Sa513OgYAAN7dPM91WZZ22y/BXWudx3Ec/v9ZAADwGYZhGKdp6rftSQkAAAQJbgAACBLcAAAQJLgBACBIcAMAQJDgBgCAIMENAABBL/9wP5/Pr8fj8eN0OpV1XUsppTRNs8thAADwjmqtX9M0/d5NKWXdRtd1z+v12l0uF8ENAAB/4Xa7Pc/nc7dtT0oAACBIcAMAQJDgBgCAIMENAABBghsAAIIENwAABAluAAAIEtwAABAkuAEAIEhwAwBAkOAGAIAgwQ0AAEGCGwAAggQ3AAAECW4AAAgS3AAAECS4AQAgSHADAECQ4AYAgCDBDQAAQYIbAACCBDcAAAQJbgAACBLcAAAQJLgBACBIcAMAQJDgBgCAIMENAABBghsAAIIENwAABAluAAAIEtwAABAkuAEAIEhwAwBAkOAGAIAgwQ3AAAECW4AAAgQ3AAAECS4AQAgSHADAECQ4AYAgCDBDQAAQYIbAACCBDcAAAQJbgAACBLcAAAQJLgBACBIcAMAQJDgBgCAIMENAABBghsAAIIENwAABAluAAAIEtwAABAkuAEAIEhwAwBAkOAGAIAgwQ0AAEGCGwAAggQ3AAAECW4AAAgS3AAAECS4AQAgSHADAECQ4AYAgKDDyzgcluPx+HOvYwAA4N3d7/fvpZRu200pZd1G3/fTOI7DHocBAMAnGIZhnKap37YnJQAAECS4AQAgSHADAECQ4AYAgCDBDQAAQYIbAACCBDcAAAS9/MPdtu1Sa513vAcAAN7aPM91WZZ22y/BDQAA/FuelAAAQJDgBgCAoF8iC0GoSSDMLwAAAABJRU5ErkJggg==)![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAtCAYAAABxsjF3AAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABL0lEQVRIie3WUWeFYBjA8adW+xyLxWRiYmJEjJgYMTFixb7E7vsSscU4TIxIjBgjJuYwmVisz3FWe59dnePsnDrntN3sopfn5n3en/f2D4gIbWPb9g0AYBRFetcbGv5wBjzgAQ94wAP+7xgURXkCAOw7qqo+QpIkx7/BaZoeASKCLMvPfaCmaQ+ICICIEMfxSR+cZdnhDCMiSJL0sgnUdT2amhkOw/B0HaQoiozH44MlTAihRFF8XYUNw7ifb5IfgRIEwdmqX/M83+/EhBBKEIT3Nmya5t1iDS3l0Wg0Ol+ENE1/FUWxtxY3TbPF8/z7PLYs67atw1rjzPf9iylkGKYuy3J3Y1zXNcNx3AcAoOM4110F2HqJiOB53iXLsp9VVe30xpPJZNt13auuPSLCN6d26YDeEpvmAAAAAElFTkSuQmCC)![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAABtCAYAAADXjdlXAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACnElEQVR4nO3cMUpjURSA4fsGG12CjZ2QlMbVCFmGa3EBcTnJlAnY2bgDnTJTZYgDM10M8n9fd+A9OOUPF840xtgPACDlx7kXAAC+ngAAgKCL42G1Wi3n8/n2XMsAAKex3W7ny+VydZg/BcBsNtvd3d39/Pq1AIBT2u/30/HsCQAAggQAAAQJAAAIEgAAECQAACBIAABA0DSOTgE/PDy8PD8//5qm6T+/AADfzfv7++XT09Pt4+PjGOOvOwBvb2+3Z9kKADipq6urcXNz82f2BAAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACLo4Hq6vr1/GGL/OtAsAcCIfHx+Xr6+vt4d5GmPsD8N6vb5fLBabs2wGAJzMZrNZ3N/frw+zJwAACBIAABAkAAAgSAAAQJAAAIAgAQAAQZ/uAOx2u9k0Tft/fQwAfE+73W52PH+6AwAANHgCAIAgAQAAQb8BriY3FdFFr3UAAAAASUVORK5CYII=)![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAiUAAAA9CAMAAABFqekGAAADAFBMVEUAAAABAQECAgIDAwMEBAQFBQUGBgYHBwcICAgJCQkKCgoLCwsMDAwNDQ0ODg4PDw8QEBARERESEhITExMUFBQVFRUWFhYXFxcYGBgZGRkaGhobGxscHBwdHR0eHh4fHx8gICAgICAiIiIjIyMkJCQkJCQmJiYnJycoKCgoKCgqKiorKyssLCwsLCwuLi4vLy8wMDAwMDAyMjIzMzM0NDQ0NDQ2NjY3Nzc4ODg4ODg6Ojo7Ozs8PDw8PDw+Pj4/Pz9AQEBBQUFBQUFDQ0NERERFRUVGRkZHR0dISEhJSUlJSUlLS0tMTExNTU1OTk5PT09QUFBRUVFRUVFTU1NUVFRVVVVWVlZXV1dYWFhZWVlZWVlbW1tcXFxdXV1eXl5fX19gYGBhYWFhYWFjY2NkZGRlZWVmZmZnZ2doaGhpaWlpaWlra2tsbGxtbW1ubm5vb29wcHBxcXFxcXFzc3N0dHR1dXV2dnZ3d3d4eHh5eXl5eXl7e3t8fHx9fX1+fn5/f3+AgICBgYGCgoKDg4ODg4OFhYWGhoaHh4eIiIiJiYmKioqLi4uMjIyNjY2Ojo6Pj4+QkJCRkZGSkpKTk5OTk5OVlZWWlpaXl5eYmJiZmZmampqbm5ucnJydnZ2enp6fn5+goKChoaGioqKjo6Ojo6OlpaWmpqanp6eoqKipqamqqqqrq6usrKytra2urq6vr6+wsLCxsbGysrKzs7Ozs7O1tbW2tra3t7e4uLi5ubm6urq7u7u8vLy9vb2+vr6/v7/AwMDBwcHCwsLDw8PDw8PFxcXGxsbHx8fIyMjJycnKysrLy8vMzMzNzc3Ozs7Pz8/Q0NDR0dHS0tLT09PT09PV1dXW1tbX19fY2NjZ2dna2trb29vc3Nzd3d3e3t7f39/g4ODh4eHi4uLj4+Pj4+Pl5eXm5ubn5+fo6Ojp6enq6urr6+vs7Ozt7e3u7u7v7+/w8PDx8fHy8vLz8/Pz8/P19fX29vb39/f4+Pj5+fn6+vr7+/v8/Pz9/f3+/v7///8OeeLkAAAAAWJLR0QAiAUdSAAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAKZJREFUeJzt0jENADAMwLDyJ71CyDlVshHkyDwo8zuAA1xCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJTSX0FxCcwnNJbQFGLFVzoVr7SUAAAAASUVORK5CYII=)
+
+Anonyymi Oy
+
+Board of Directors
+
+**Part-145 Organisation**
+
+**ACCOUNTABLE MANAGER**
+
+**QUALITY MANAGER**
+
+**CONTRACT AUDITORS**
+
+**TECHNICAL MANAGER**
+
+BASE, LINE AND COMPONENT MAINTENANCE
+
+CERTIFYING STAFF MECHANICS AND TECHNICIANS
+
+## **CERTIFYING STAFF AND SUPPORT STAFF**
+
+Certifying staff and support staff are listed in section 5.5. Their training, work experience, and qualification requirements are presented in section 3.4.
+
+## **AVAILABLE WORK FORCE**
+
+| **Position** | **Quantity** | **Part-145 Allocation h / year** | **Other Group Tasks h / year** | **Note** |
+| :--- | :--- | :--- | :--- | :--- |
+| Tech. Manager + HTA | 1 | 800 h | 800 h | - |
+| HTA and Maintenance Planner | 8 | 6400 h | 1600 h | - |
+| | | | | |
+| **Maintenance Personnel Total:** | **9** | **Total approx. 7200 h** | - | - |
+| | | | - | |
+| Accountable Manager (part-time) | 1 | 100 | Full-time | |
+| Quality Manager (part-time) | 1 | 300 | Full-time | |
+| Auditor (part-time) | 1 | 50 - 100 | 50 - 100 | |
+
+HTAs act, when necessary, as support staff in accordance with Part-145.A.30(h)(1i) for base maintenance of complex motor-powered aircraft (section 1.9.2, item 1 A2).
+
+Workforce utilisation planning is presented in section 2.22.
+
+## **GENERAL DESCRIPTION OF FACILITIES**
+
+#### **Base Maintenance Facilities**
+
+### **Main Base**
+
+Address: Anonyymi Oy, Lentoasemantie, 01530 Vantaa.
+
+- Leased from Lentoasemakiinteistöt (LAK) Oyj
+- Facilities locked and under access control
+- Maintenance Hangar facilities (floor plan in attached appendix):
+    - Hangar space 1500 m²,
+        - including, e.g., locked cabinet for unserviceable parts (class 3),
+    - Equipment room 12 m²
+    - Office space 23 m², also containing
+        - Goods receiving point
+        - Locked storage cabinets for unserviceable parts and quarantine parts (class 2)
+        - Locked storage cabinets for serviceable spare parts (class 1).
+    - Office has broadband connections
+
+Base Maintenance Equipment:
+
+- Electrical network 230/400V,
+- Hot and cold water (2 water points in hangar)
+- Compressed air station
+- Personnel lift
+
+#### **Permanent Line Maintenance Facilities**
+
+- A permanent line maintenance station is approved for use by the organisation according to section 1.8.4.
+
+Anonyymi Oy / Helsinki-Vantaa Airport
+
+- The maintenance hangar also functions as a line maintenance station (floor plan in attached appendix)
+-
+
+#### **Temporary Line Maintenance Stations**
+
+Temporary line maintenance is used for short-term operations where it is not possible or practical to rely on permanent maintenance stations.
+
+A list of temporary line maintenance stations is maintained in section 5.3 of this manual's appendix. A temporary line maintenance station is approved for use by the organisation according to section 1.8.4.
+
+A temporary line maintenance station is staffed as necessary; the usage period is a maximum of 4 weeks.
+
+#### **Line Maintenance Station Approval and Use**
+
+- **Commissioning Inspection**
+
+The Technical Manager is responsible for the commissioning inspection and approval for use of a line maintenance station. The commissioning inspection examines the station's technical and practical suitability for the intended scope of work and, if necessary, prepares operating instructions for the station.
+
+- **Prerequisites for Approval:**
+    - Availability of the literature, tools, maintenance equipment, and spare parts required for the maintenance work,
+    - If required, electricity, water, compressed air, and communication links,
+    - Availability of suitable hangar space or conditions allowing work outdoors,
+    - The following prerequisites are met:
+        - The work object can be protected from rain, dust, and wind,
+        - The location has adequate lighting and satisfactory working conditions,
+        - Work can be interrupted if deteriorating conditions jeopardise work quality,
+        - Conditions are recorded in the maintenance station report (ref. 2.13.5),
+    - Maintenance work can be performed according to base maintenance standards.
+
+- **Approval**
+    - A **permanent line maintenance station** or its modification is approved by the NAA according to section 1.11.
+        - The modification proposal is accompanied by the minutes of the station's commissioning inspection.
+    - A **temporary line maintenance station** is approved for use by the Technical Manager using the indirect approval procedure according to section 1.11. The commissioning notification is accompanied by the minutes of the station's commissioning inspection and a copy of the updated MOE section 5.3 page. The station can be taken into use once the NAA has provided confirmation (e.g., via email) of receipt of the station approval notification.
+
+- **Use**
+
+The use of the station and any familiarisation training are agreed upon and arranged with the operator if necessary.
+
+Before each use, it is verified that the station is in an acceptable condition for the intended maintenance.
+
+During maintenance, conditions are monitored to ensure they meet requirements, and condition details are recorded in the maintenance station report.
+
+A new permanent maintenance station is included in the organisation's audit programme. The Quality Manager decides on the audit of a temporary maintenance station.
+
+## **ORGANISATION'S MAINTENANCE CAPABILITIES AND SCOPE OF WORK**
+
+#### **Organisation's Maintenance Capabilities and their Definition**
+
+Maintenance capabilities refer to the maintenance organisation's ability to perform aircraft or component maintenance in accordance with the approved maintenance requirements. Capabilities are defined and maintained through capability reviews aligned with the scope of work.
+
+### **In the capability review for aircraft and component maintenance, it is confirmed that**
+
+- The maintenance requirements necessitated by the approved scope of work are defined and can be met.
+- The HTA and task authorisations of the maintenance personnel are sufficient and valid.
+- The maintenance data required by the scope of work (AMC 145.A.45b) is available, up-to-date, and covers the requirements of maintenance programmes, TC/STC holders, and aviation authorities. Additionally, type-specific CDCCL and EWIS additional requirements are identified, and compliant procedures are developed if necessary.
+- Tool rental agreements have been made, and the procurement procedure for each tool is defined (ensuring availability).
+- Frequently required equipment, minor spare parts, general consumables, as well as standard spare parts, oils, greases, and fluids are defined and procured into stock.
+- Space, environmental, and special requirements (incl. storage and handling of spare parts) can be met as required.
+- The control subjects required for maintaining capabilities are defined, and the monitoring procedure identifies and reports the expiration of said capability.
+
+In maintaining capabilities, it is ensured that the maintenance capabilities correspond to the scope of work of the approval and that any temporary lack of capability is identified and considered when accepting work orders.
+
+The capability review is performed by the HTA for the aircraft type. The review results with reference data are recorded in a review document, which is archived. The review is approved by the Technical Manager.
+
+The maintenance capabilities for contract aircraft are maintained continuously. For aircraft coming in for maintenance on an ad-hoc basis, the maintenance capability is activated at the latest upon acceptance of the work order. Additionally, a capability review is performed or checked if:
+- A change to the scope of work, a new aircraft type, or component maintenance is applied for,
+- There is a significant change to the aircraft's or component's maintenance programme or instructions,
+- A change or update need is identified in the maintenance capabilities.
+
+If any of the above points affect maintenance capability, the Technical Manager takes the necessary actions to achieve the required capability. Missing resources or materials (personnel, training, facilities, material, workshop equipment, spare parts, etc.) are procured, or their availability is ensured through rental or loan agreements. If the deficiency cannot be filled, the Technical Manager makes the necessary changes to the organisation's scope of work or negotiates an alternative procedure with the NAA.
+
+If a temporary deficiency in capabilities occurs for a specified period, the scope of work is restricted for the corresponding period. The restriction and its removal with justifications are recorded in the capability document.
+
+#### **Organisation's Scope of Work**
+
+The maintenance organisation may perform maintenance according to its approval and issue a related certificate of release to service in accordance with Part-145 standards for the aircraft and components listed below, subject to the specified periodic maintenance or task limitations mentioned in the respective items.
+
+### **Maintenance in this context means any of the following work or their combination**
+
+- Scheduled, calendar-based, or flight cycle-based maintenance or inspection (items 1 and 2),
+- Troubleshooting and repair, version/device/part replacement and assembly,
+- Modification work and repairs under the conditions and limitations of sections 2.12 and 2.9,
+- Special maintenance under conditions/limitations of section 2.24 (permitted penetrant dye inspections, borescope inspections, composite structure tap tests, weighings).
+
+### **Base, Line, and Component Maintenance**
+
+A1/A2 Aeroplanes
+
+| **Class** | **Manufacturer and Type** | **Line Maintenance** | **Base Maintenance** |
+| :--- | :--- | :--- | :--- |
+| A2<br><br>Other than complex motor-powered aircraft | Cessna 152 | 50 and 100 fh | Annual |
+| PA-28 Series | 50 and 100 fh | 500 fh, 1000 fh, Annual |
+| A2<br><br>Complex motor-powered aircraft | Beech 90 Series (PWC PT6) | All | Phase 1 - 4 |
+| Cessna 525/525A/525B (Williams FJ 44) | All | All |
+| A1<br><br>Motor-powered aircraft | Bombardier CL-600-2B16 | 6 mo / 12mo<br><br>/ 400fh | - |
+
+C Component Maintenance
+
+Component maintenance includes the following scopes of work:
+
+C14 Landing Gear
+
+A detailed description of the component maintenance scope of work is presented in a separate MOE Component Capability List.
+
+### **Line Maintenance**
+
+Line maintenance is limited to the line maintenance tasks permitted by AMC 145.10, section 1 (Line Maintenance), and is defined case-by-case in the approval procedure of section 1.8.4.
+
+## **NOTIFICATION OF CHANGES**
+
+The maintenance organisation notifies the NAA if:
+
+- The organisation's name, location, or facilities change,
+- The Accountable Manager, nominated post holders, or Quality Manager changes,
+- Changes occur to facilities, equipment, tools, materials, procedures, scope of work tasks, or certifying staff that may affect the approval.
+
+An extension of the approval is notified using EASA Form 2 (or equivalent NAA form). A change of post holder is notified using EASA Form 4 (or equivalent NAA form).
+
+The above changes and their associated procedures are negotiated before the change is implemented, or if this is not possible or known, as soon as possible. The Technical Manager is responsible for the procedure, who, when assessing the change, must also consider the indirect effects on the maintenance organisation, manual, and maintenance activities.
+
+If an unplanned change occurs in the above matters (e.g., as a result of an unforeseen event), the organisation's accountable management ensures that a temporary operating model is agreed with the NAA before the new procedure or person is approved by the authority. The actual notification is made in the manner required by the NAA.
+
+If the organisation ceases operations, the maintenance records for which the maintenance organisation is responsible for retention (2.17) are handed over to the aircraft owner or CAM organisation. If the owner cannot be traced, the maintenance records are stored as required by the NAA.
+
+### **Implementation of Part-145 Requirements**
+
+The Technical Manager monitors monthly changes to Part-145, and where relevant, Part-M and Part-66 regulations, from the EASA and NAA websites. If the aforementioned Part-requirements change, a written impact assessment is performed for the changed items, identifying the changed items/matters and the actions needed to fulfil the new/changed requirements, or that no changes are needed.
+
+If the impact assessment leads to a change in the MOE, the assessment is attached to the MOE change submitted to the NAA. The approved change is implemented once the implementation and any additional measures required by the NAA have been completed.
+
+The Technical Manager is responsible for the implementation procedure.
+
+## **AMENDMENT PROCEDURE OF THE ORGANISATION EXPOSITION**
+
+### **Basis**
+
+The page header contains the page number (control identifier), issue date, and revision level. The manual is not amended by hand, and no temporary changes are made to it.
+
+Changes to the manual are approved by the NAA before their implementation. Notwithstanding the foregoing, the changes listed below can be approved using the indirect approval method. In this case, the change is approved by the Technical Manager and the change is notified to the NAA. The NAA may return the change for re-preparation for a justified reason.
+
+### **However, the following can be approved using the indirect method**
+
+- Minor error corrections and textual clarifications to the manual and its appendices,
+- Approval for use of temporary line maintenance stations according to section 1.8.4,
+- Authorisations of HTA personnel according to section 3.4,
+- Updates to appendices and lists (Part 5).
+
+### **Amendment Procedure**
+
+The amended text or figure (deletion or addition) is marked on the left side of the relevant item with a vertical line. In an amendment, all pages receive the same amendment number.
+
+When the manual has been amended, the Technical Manager records the manual check in the List of Effective Pages (page 5).
+
+Amendment documents are sent to the NAA electronically. The documents are furnished with appropriate signatures and accompanied by a cover letter with a description of the changes.
+
+Approval of Changes:
+
+When a change is approved by the NAA, the Technical Manager sends the new amendment electronically to the NAA, which, after checks and any additional clarifications, notifies in writing the approval of the change (or conditional approval).
+
+When a change is approved by the Technical Manager (indirect approval), he records the approval in the amendment list (page 4) and sends the new amendment electronically to the NAA. The change can be implemented once the NAA has provided confirmation (e.g., via email) of receipt of the change notification.
+
+When the change is approved, the Technical Manager
+- Updates the amendment list (if necessary),
+- Is responsible for updating the distributed manuals (excluding NAA)
+    - Updates himself or delegates the update with written instructions/confirmation to the manual holders,
+- Is responsible for the training and communication required for the implementation of the change,
+- Archives the old master copy for at least 3 years and disposes of other old amendments.
+
+### **Manual (MOE) Distribution**
+
+- Technical Manager (master copy)
+- Aviation Authority (electronic version)
+- Personnel (electronic version)
+
+### **Responsibilities**
+
+The Technical Manager is responsible for the manual and its currency, amendment, distribution, and archiving. He is also responsible for the control and maintenance of forms related to the manual procedures. The forms in use with their revision information are presented collectively in the form list.
+
+# **PART 2: MAINTENANCE PROCEDURES**
+
+## **PROCEDURE FOR ASSESSMENT AND MONITORING OF SUPPLIERS AND SUBCONTRACTORS**
+
+The maintenance organisation uses EASA-approved organisations or aircraft/component manufacturers as suppliers. Other so-called broker organisations may also be used if the EASA airworthiness of the item can be reliably verified. Standard suppliers are used where possible, and a separate supplier list is maintained. The reliability and quality level of suppliers are monitored in connection with deliveries. If problems arise in deliveries (items or documents), the matter is reclaimed. If recurring problems occur, the supplier is changed.
+
+The maintenance organisation does not use subcontractors.
+
+## **INSPECTION AND APPROVAL OF AIRCRAFT PARTS, EQUIPMENT AND MATERIALS**
+
+An incoming goods inspection is performed for arriving items (part/equipment/material), confirming:
+
+- The shipping packaging is appropriate and there is no transport damage,
+- The package contents correspond to the order and packing list,
+- The required airworthiness documents are included,
+- The identification details and markings of the item and documents correspond to each other,
+- Based on visual inspection, the item with its protections is in good condition.
+- The receiving inspection for ESDS devices is performed on a grounded bench or surface. Device handlers use a grounding wrist strap if necessary. After inspection, the device is stored in its original protective bag until installation.
+
+The item's receiving inspection and airworthiness approval* are performed by certifying staff. After airworthiness approval and stock recordings, the parts/equipment/material can be installed on the aircraft or stored.
+
+If the item is found defective upon receipt, it is quarantined and the item is returned to the supplier (or disposed of). If the item's airworthiness documents are deficient, the missing documents are obtained before the item is approved for stock or use. If the documents cannot be obtained, the item is returned to the supplier. An item whose receiving inspection has been suspended for any reason is handled and stored according to sections 2.3.2-3.
+
+### ***Airworthiness Approval**
+
+- A new part or equipment can be approved if one of the following documents has been issued for it:
+    - EASA/JAA Form 1 (JAA before 28.11.2004),
+    - FAA Form 8130-3 or 8130-4, issued by the manufacturer or an FAA representative,
+        - Limitation: A critical part shall not be replaced with a PMA part.
+    - TCA Form 24-0078, issued by the manufacturer or a TCA representative,
+    - Original Manufacturer's Certificate, the manufacturer's original certificate,
+    - Documents specifically approved by EASA or the NAA.
+- A used part or equipment can be approved if one of the following documents has been issued for it:
+    - EASA/JAA Form 1, issued by an EASA/JAA organisation (JAA before 28.9.2004),
+    - FAA Form 8130-3 or 8130-4, issued by an EASA/JAA approved FAA organisation,
+    - TCA Form 24-0078, issued by an EASA/JAA approved TCA organisation,
+    - Documents specifically approved by EASA or the NAA.
+- A standard part and material can be approved in the following cases:
+    - Parts are defined as standard parts in the aircraft parts list (part number refers to an approved aviation standard e.g., AN, MS, NAS).
+    - The part is listed in the aircraft's standard parts list or another manufacturer's publication,
+    - The material (e.g., aluminum sheet, grease) possesses an approved aviation specification.
+
+The above parts require the manufacturer's assurance that the parts are items conforming to the above standards. If these parts come via a separate supplier, they must have identification data and the supplier's assurance that the parts conform to the given data and the original airworthiness documents for the parts are available if needed.
+
+## **CONTROL OF AIRCRAFT PARTS, EQUIPMENT AND MATERIALS**
+
+#### **Classification**
+
+Aircraft parts, raw materials, and consumables are classified as follows:
+
+Class 1: Serviceable parts (equipped with appropriate airworthiness documents).
+Class 2: Unserviceable parts (can be rendered serviceable)
+
+Class 3: Beyond repair parts (serviceability cannot be restored)
+
+Class 4: Standard parts, which are defined in the manufacturer's maintenance data or parts list
+
+Class 5: General parts, consumables, and raw materials, whose origin is known and confirmed to meet aviation requirements.
+
+#### **Identification**
+
+Upon receipt of serviceable parts, the shipment batch's EASA/JAA Form 1 and the parts are marked with the shipment batch identification number, using the purchase order number for that goods batch (and the receipt date if necessary). Additionally, shelf-life material is labeled with an "EXPIRY DATE" sticker. After this, the material's control files are updated, documents are archived, and the material is stored or put into use.
+
+A serviceable part (class 1) can, if necessary, also be equipped with a green tag, on which the part's identification and control data are recorded. If the part's airworthiness documents have deficiencies, they are resolved before the part is accepted into class 1.
+
+An unserviceable (class 2) part is stored separately from serviceable parts and is equipped, if necessary, with a red tag, on which the part's identification and control data are recorded. This class includes parts sent for maintenance, repair, or modification, as well as quarantine parts under receiving inspection or airworthiness determination.
+
+An unserviceable part (class 3) is always stored separately from other parts. Parts are handled according to section 2.3.5. Class 3 includes spare parts
+- that have reached or exceeded their approved service life, or
+- that have an irreparable fault or damage, or
+- that have been in an accident that likely affects their airworthiness
+- whose airworthiness cannot be established or restored by the manufacturer or an approved maintenance organisation (etc.).
+
+#### **Storage**
+
+Parts of each spare part group (classes 1, 2, and 3) are stored in their own lockable cabinets. The locations of storage cabinets are described in the floor plans of permanent maintenance stations (1.8.1-2). Each storage area is marked according to its classification. Spare parts are not stored at temporary maintenance stations. All ESDS equipment or parts are stored in appropriate protective bags.
+
+Standard parts (class 4) and general materials (class 5) are recorded in an identifiable manner and stored separately in appropriate storage locations (stores or workstations). Storage is performed by an HTA.
+
+The Technical Manager is responsible for ensuring that
+- The service life of materials, parts, and equipment is monitored manually,
+- Modification and airworthiness directive tasks for equipment are performed if necessary,
+- Expired material is removed from stock or use and disposed of,
+- Storage conditions are maintained to meet the manufacturer's requirements.
+
+Storage areas are kept locked or manned. Access to the store is permitted for the maintenance organisation's permanent personnel; other persons are allowed access under the supervision of a permanent employee.
+
+#### **Release to Maintenance**
+
+The identification number of material, part, or equipment issued from stock is recorded in the spare parts list for that maintenance job and on the equipment card (if opened).
+
+Before use, the HTA checks that the material, part, or equipment is serviceable in terms of airworthiness documents, service life limitations, and storage method. Additionally, before installing a component, compatibility of different modification levels must be verified, and that applicable airworthiness directives and the appropriate receiving inspection have been performed. If at this stage it is noticed that the device (etc.) cannot be installed, it is transferred to the unserviceable parts (class 2) cabinet for further action.
+
+Equipment and components of aircraft under maintenance are stored under supervision or in a locked space.
+
+#### **Destruction (Mutilation)**
+
+A beyond repair part or equipment is handed over to the operator appropriately marked. The part/equipment can also be scrapped on the operator's order; destruction is done using a suitable method, for example
+- Grinding
+- Burning
+- Removing a lug or similar characteristic
+- Making a permanent deformation
+- Making a hole by flame cutting or milling machine
+- Melting
+- Cutting into pieces
+- Another method approved by the authority.
+
+A beyond repair part or equipment can, with the owner's permission, also be released for training or research use to an appropriate and reliable organisation, provided that the part/equipment is marked and it is agreed in a written release agreement that the part/equipment may not be transferred further. In this case, the part/equipment can be released using the following procedures:
+- Fitted with a permanent "NOT SERVICEABLE" marking
+- Removing the part's original identification data
+- Removing the identification plate
+- Maintaining tracking and traceability records based on serial number and unique identifiers for unrepairable parts
+- Providing written instructions for the final scrapping of the part.
+
+## **APPROVAL OF TOOLS AND EQUIPMENT**
+
+#### **General**
+
+The Technical Manager is responsible for the procurement of the organisation's tools, measuring instruments, and equipment, as well as their acceptance for use and maintenance. He makes tool procurements so that they meet the requirements of the planned maintenance activity in terms of quantity and quality.
+
+All tools and equipment (individually or in a group) are recorded and under control. A file is kept for special tools, collecting all special tools in use by the maintenance organisation. The Technical Manager is responsible for control.
+
+Rarely needed tools can also be acquired by renting. In this case, the availability of the tool for use is agreed by a rental agreement. The procurement source and procedure for the rented tool are recorded in the capability review. The Technical Manager is responsible for the procedure.
+
+#### **Approval of Replacement Tools/Equipment**
+
+If the manufacturer's tool or equipment is not reasonably available, it can be replaced by an alternative tool or equipment that can achieve the required maintenance task outcome. A Part-145 approved, original model sample or the manufacturer's workshop drawings are used as an aid for comparison. A document is prepared for the approval of the replacement tool/equipment, recording the basis for substitution, the comparison procedure, and the applications.
+
+An equipment card is opened for the replacement tool/equipment, on which the approval and the original tool number are noted, along with a reference to the review document. The actions are performed by an HTA. The card is kept in the TOOLS folder.
+
+#### **Manufacture and Approval of Tools/Equipment**
+
+If a tool/equipment is not reasonably available, it can be manufactured in accordance with drawings and instructions published by the manufacturer. The Technical Manager performs a commissioning review of the self-manufactured tool before use, in a manner corresponding to the principles of section 2.4.2. Self-manufactured tools are numbered with the manufacturer's tool numbering and the organisation's identifier. Manufacturing documents are archived in the TOOLS folder. The actions are performed by an HTA.
+
+## **MAINTENANCE AND CALIBRATION OF TOOLS AND EQUIPMENT**
+
+#### **Registration and Identification of Tools and Equipment**
+
+A register is maintained for the organisation's maintenance and workshop equipment, showing the identification number, description, location, intended use, and any maintenance requirement (or its reference).
+
+Tools or equipment controlled separately are registered for time control and equipped with their own equipment card. In addition to identification data, the maintenance/calibration interval and their performances and performers are recorded on the equipment card. The equipment card (incl. the last maintenance/calibration report) is kept in the TOOLS folder. The time control list shows the control period in addition to the last and next maintenance/calibration date. Controlled tools and equipment are labeled with a sticker showing the expiration date of the maintenance/calibration.
+
+General tools and equipment are inspected (and maintained if necessary) annually. The inspection is recorded.
+
+The Technical Manager is responsible for the registration, identification, and record-keeping of tools and equipment, as well as their control, inspections, and maintenance.
+
+#### **Control of Calibrated Measuring Equipment**
+
+Measuring instruments used for adjustments or maintenance measurements are calibrated according to the recommendations of the respective instrument's manufacturer or the aircraft's maintenance instructions. In the absence of a recommendation, the calibration interval for a measuring instrument is one year, which can be extended to three years based on experience.
+
+_*Based on experience*_ means that the measurement results obtained with the measuring instrument have been found reliable, no operational faults have been observed in its use, and the same measurement result is consistently obtained in comparison measurements. Given recommendations may be deviated from if the structural measurement accuracy of the measuring instrument is many times greater than required and an alternative recommendation is obtained from the instrument's calibrator.
+
+In the extension decision, the instrument's low usage and storage conditions (no changes) can also be considered. However, the calibration intervals of measuring instruments in daily use are not extended.
+
+The extension decision is made in connection with the annual review of the measuring instrument. The Technical Manager can grant an extension a maximum of two times. The approval of the extension period with justifications is recorded on the equipment card.
+
+If it is suspected that the measuring instrument does not meet requirements, it is calibrated before use, regardless of the inspection period. Measuring instruments used for process control are calibrated only if necessary. Calibratable measuring instruments are labeled with "NEXT INSP." information, and other measuring instruments with a "NOT CALIBRATED" label. Instrument groups are also separated in the record-keeping (control).
+
+The Technical Manager is responsible for the control of calibratable measuring instruments and their submission to approved measuring instrument inspection organisations. Calibration is performed in an accredited measuring instrument laboratory or by a supplier whose measurement methods can be traced to national standards.
+
+#### **Acceptance of Measuring Equipment for Use**
+
+A new or post-calibration measuring instrument is inspected and accepted for use if it meets the usage criteria. The Technical Manager is responsible for the commissioning inspection and acceptance for use, and the HTA performs the instrument's technical inspection. The inspection and acceptance for use are recorded on the respective tool's equipment card, and the measuring instrument is labeled with a control sticker.
+
+The commissioning inspection confirms that the measuring instrument's calibration has been performed appropriately and its result is acceptable, and that the calibration tables (etc.) are usable. If necessary, a supplementary correction table can be made if the error magnitude affects the measurement accuracy. When a measuring instrument is calibrated or approved for use only in a limited function or measurement range, a clear note is made in the correction table or on the tool.
+
+If it is found that a new measuring instrument has not been calibrated or it has been made deficiently for its intended use, the measuring instrument is calibrated before commissioning.
+
+## **USE OF TOOLS AND EQUIPMENT (INCL. ALTERNATIVE TOOLS)**
+
+General tools are placed in tool trolleys and maintenance stations. The tool user checks the tools of the trolley or workstation they used at the end of the workday and upon completion of the maintenance task. Deficiencies are resolved immediately. If a tool's condition is found to be unsatisfactory, the observer removes the tool from service. The Technical Manager is responsible for procuring a replacement tool.
+
+Special tools and other shared equipment are stored in tool cabinets or at workstations, where they have their own place. The tool/equipment's condition is checked every time upon commissioning, and it is returned to storage in working condition after the need for use has ended.
+
+Special tools in their entirety and general tools on a sample basis are inspected monthly by the Technical Manager; inspections with observations are recorded.
+
+Faulty or suspected faulty tools are moved out of reach. The tool is sent for repair or a replacement tool is procured.
+
+Instruction for the use of special tools is provided initially upon commissioning if necessary, and subsequently in recurrent training. Training is recorded in the training records.
+
+The Technical Manager is responsible for the above procedures; he is also responsible for the approval of alternative tools.
+
+## **CLEANLINESS STANDARDS OF MAINTENANCE FACILITIES**
+
+The maintenance organisation does not perform any maintenance tasks that impose special requirements regarding cleanliness, such as instrument repairs.
+
+The cleanliness level of the facilities is maintained such that possible maintenance tasks according to the scope of work, as well as equipment and tool work, can be performed without compromising quality standards. If work is interrupted, the maintenance objects and removed parts are protected appropriately.
+
+Facility cleaning is performed as necessary. The maintenance station is always cleaned after maintenance. The Technical Manager is responsible for a sufficient cleanliness level.
+
+## **MAINTENANCE DATA, ITS UPDATING AND AVAILABILITY, AND LINK TO TC HOLDER'S DATA**
+
+Maintenance instructions used are those defined in the aircraft's maintenance programmes or in maintenance work orders, which are obtained or made available to the maintenance organisation as follows:
+
+- From the operator's CAM organisation, when the maintenance contract has agreed on the provision of maintenance instructions (maintenance data) required for the implementation of the maintenance programme to the maintenance provider. Instructions are provided in written or electronic publication form or via the Internet.
+
+If reliance is placed on maintenance instructions not defined in the approved maintenance programme, they must be accompanied by a written assurance from the operator's CAM organisation that the said instructions are compliant with requirements and up-to-date.
+
+- By subscription agreements with TC/STC holders or approved literature providers, when the responsibility for procuring maintenance instructions lies with the maintenance organisation. Instructions are provided by post or via the Internet.
+
+If ready maintenance instructions or lists are not found in the maintenance literature for performing a task, an instruction or list compliant with the manufacturer's requirements is prepared for the work, recording the reference data and revision level of the original publication and the Technical Manager's approval.
+
+Maintenance instructions or clarifying information also include airworthiness directives (more details in 2.11) and EASA's Emergency Conformity Information (ECI) and Safety Information Notices (SIN) publications, which are monitored monthly (internet) for parts affecting the scope of work.
+
+Maintenance instructions and literature are stored in the maintenance office, where they are available to technical personnel. Changes and additions to technical literature, maintenance instructions, and airworthiness directives are processed collectively by the Technical Manager, who decides on the necessary follow-up actions (distribution, communication, update of time control, etc.).
+
+Unapproved literature is labeled "FOR TRAINING USE ONLY" or "NOT REVISED". Working copies are marked with a "WORKING COPY" identifier and disposed of after use. The Technical Manager is responsible for the procedure.
+
+The Technical Manager is responsible for the acceptance for use and control of maintenance instructions. Keeping maintenance instructions up-to-date is included as one item in maintaining maintenance capabilities (more details in 1.9.1).
+
+## **REPAIR METHODS**
+
+#### **Troubleshooting and Repair**
+
+The analysis of a fault or malfunction in an operational aircraft is primarily the responsibility of the operator's CAM organisation. If the analysis becomes the maintenance organisation's task via a work order, it is performed under the guidance of the aircraft type HTA. If necessary, he provides a statement on the aircraft's ferry flight airworthiness or follow-up actions to the operator. If a ferry flight is required, the operator obtains permission from the NAA for the flight. The fault repair is performed under approved conditions according to the work order, similar to base maintenance. If the repair must be performed under exceptional conditions, it may be done with the operator's permission, and the repair procedure is approved (2.13.4) by the Technical Manager.
+
+The aircraft type HTA addresses faults found during maintenance (more details in 2.15). Significant repair needs are reported to the operator immediately. In fault finding, the manufacturer's published fault isolation methods are utilized, and the repair is performed according to base maintenance standards.
+
+**Deferred Defects:** If a fault cannot be repaired, it can, with the operator's consent, be deferred for a justified reason. However, the deferral must not conflict with the aircraft's Minimum Equipment List (MEL) or maintenance programme. The deferral is made according to the procedures defined by the operator's CAME on the certificate of release to service and the deferred defects (etc.) page. If the above documents are not in use, the deferral review is performed according to the TC holder's maintenance instructions and minimum equipment requirements and recorded in the technical log. A time limit (date or flight hours) is given for the fault repair, which is recorded on the certificate of release to service. The deferral is made by an HTA.
+
+**Recurring Defects:** If a fault begins to recur more frequently than previous experience or information suggests, it is reported to the operator, and the cause of the fault is sought to be thoroughly investigated. If necessary, the manufacturer's maintenance support is relied upon.
+
+#### **Damage Repair**
+
+If damage repair becomes the organisation's task (work order), it begins with a preliminary inspection performed by the aircraft type HTA. The inspection clarifies the event and circumstances leading to the damage, the resulting damage, and foreseeable repair actions. A report is prepared from the inspection, which, in addition to the above information, presents any additional investigation needs and any clarifications specifically requested by the NAA, insurance company, or operator.
+
+### **Repair as Maintenance Work**
+
+If the inspection determines that the damaged item can be restored to a condition equivalent to the original by replacing/repairing/refurbishing the part/parts, the repair is considered maintenance work, which the organisation can perform on aircraft within its scope of work, provided the following conditions are met:
+- The damage can be confirmed to be limited to a replaceable or repairable part assembly,
+- The repair can be performed according to TC/STC holder's instructions without disassembling primary structures intended to be permanent,
+- The instructions used have a Part-21 compliant approval,
+- Post-repair airworthiness can be unambiguously verified.
+
+## **COMPLIANCE WITH AIRCRAFT MAINTENANCE PROGRAMME**
+
+Aircraft maintenance is performed according to the operator's work order and the aircraft's maintenance programme. If there is no maintenance programme, the maintenance requirements and maintenance bulletins published by the TC/STC holder are followed.
+
+Compliance with the maintenance programme for an individual maintenance event is ensured by maintenance planning (2.28) and checked in the certificate of release to service procedure, where the next scheduled maintenance and its deadline according to the maintenance system, as well as the time limits for maintenance actions and deferred fault repairs to be performed before the next scheduled maintenance, are also determined.
+
+If tasks related to the maintenance or maintenance control of the operator's maintenance programme are agreed to be the maintenance organisation's responsibility, this is agreed separately in the manner required by the NAA.
+
+## **PROCEDURES FOR MANDATORY AIRWORTHINESS DIRECTIVES**
+
+The maintenance organisation is responsible for the maintenance capabilities required for the performance of airworthiness directives for aircraft within its scope of work, which is checked and updated as part of the maintenance capabilities (1.9.1).
+
+The maintenance organisation procures or receives from the CAM organisation the airworthiness directives (ADs) required for maintaining maintenance capabilities, as well as Emergency Conformity Information (ECI) and Safety Information Bulletins (SIB) publications. Own procurement is done via the Internet from the aviation authorities of TC holder countries, as well as from EASA and the NAA. For contract aircraft, the impact of directives on maintenance capabilities and operations is checked and updated monthly. For other aircraft, the AD capability review is performed at the latest upon acceptance of the work order.
+
+Airworthiness directives are performed based on the operator's work order and provided maintenance data. Performances are recorded accordingly in the maintenance work documents and presented upon maintenance handover. The operator is responsible for updating control data. If an unperformed airworthiness directive is found during maintenance, it is reported to the operator, who decides on its inclusion in the work order.
+
+The Technical Manager is responsible for the procedure.
+
+## **PROCEDURES FOR OPTIONAL MODIFICATIONS**
+
+If a voluntary modification published by a TC/STC holder comes as a work order task for the maintenance organisation, its performance prerequisites are first checked. The review confirms the sufficiency of the scope of work, resources, and approved instructions, and determines whether the modification work can be performed by the Technical Manager's decision or requires EASA permission. The performance estimate for the modification work is based on data approved by EASA or a Part-21 approved design organisation. In unclear cases, the matter is clarified with the NAA.
+
+Subject to the above review and the modification instructions allowing, a modification work published by a maintenance bulletin can be performed directly by the Technical Manager's decision if the bulletin publisher is the type certificate holder of the aircraft or equipment, the type certification state authority, EASA, or an EASA-approved entity.
+
+In other cases, the modification work can only be performed with EASA permission. If the permit application becomes the maintenance organisation's task, a work plan (incl. modification instructions) is attached to it. The work plan presents the implementation of the modification step by step, the instructions and work methods used, and the airworthiness assurance procedures. The operator applies for the modification permit. The modification work is performed according to the approved work plan, the modification instructions, and the permit conditions.
+
+EASA-approved STC modification works can be performed directly by the Technical Manager's decision. Similarly, an STC modification work approved in an EU member state before 28.9.2003 can be performed without EASA approval, if the maintenance organisation's scope of work allows it; however, the modification and its approval reference are notified to the NAA before implementation.
+
+## **MAINTENANCE PLANNING, WORK CARDS AND WORK STAGES**
+
+#### **Maintenance Work Cards**
+
+- Standard Forms: Work Order, Certificate of Release to Service, Work and Inspection List, and Spare Parts List
+    - Or the above forms replaced by a form printout from the aircraft control programme.
+- Maintenance Lists, used depending on the scope of maintenance,
+- Additional Forms, used if necessary.
+
+Work card pages are forms, printouts, or maintenance instruction copies. A list of the forms in use and sample copies are in the forms folder. The Technical Manager is responsible for the approval for use and control of the forms. Authority-published forms can also be used as additional forms. In very small maintenance tasks and fault repairs, the standard forms can be replaced by a single form containing the relevant matters.
+
+The work order is made on a form prepared by the operator or the maintenance provider. The order (and order clarifications) record the approval of both parties. By separate agreement, small or recurring tasks from a CAMO customer can be ordered and managed with a monthly work order; in this case, if necessary, the CRS is given in the logbook/technical log.
+
+#### **Completion of Work Cards**
+
+During work preparation, the basic information required by the scope of maintenance is recorded on the work cards. During maintenance work stages, the performed actions, inspections, measurements, and their results are marked on the documents. The measured value is recorded in full.
+
+Completed maintenance work is signed off by a technician, mechanic, or HTA within the scope approved by the Technical Manager. Signing authorities are defined in a list maintained by the Technical Manager. In other cases, dual sign-off is used, with verification by an HTA. Sign-off is done with initials or a stamp. The entry must be clearly legible and non-removable. An incorrect entry can be crossed out with a reason for removal or a replacement entry. An inapplicable maintenance list item is signed off by the HTA with the notation N/A and initials.
+
+The certificate of release to service on behalf of the maintenance organisation is issued by an authorised HTA. The sign-off entry consists of the date and signature, as well as the authorisation number or stamp. The stamps in use and the personal authorisation numbers (ID) and initials used for sign-offs are presented in the personnel register.
+
+#### **Maintenance Planning**
+
+An HTA appointed by the Technical Manager plans the maintenance based on the work order as follows:
+- Ensuring that the maintenance capabilities required for the work order/maintenance are sufficient and valid, and that the ordered maintenance can be completed within the maintenance organisation's scope of work. The use of other Part-145 suppliers or subcontractors is notified to the operator,
+- Ensuring that all work intended to be performed during the maintenance is included in the operator's work order and that the parties have a consistent understanding of the coverage of the work order's maintenance,
+- Assigning a work number to the maintenance, recording basic maintenance information on the standard forms, and assembling the work documents into a maintenance folder,
+- Ensuring the availability of special tools, spare parts, materials, and instructions, as well as the level of maintenance conditions and personnel availability for the maintenance work,
+- Phasing the maintenance into available workforce, space, and equipment resources, considering possible special work/maintenance and possible human factors limitations,
+- Anticipating additional inspection points for critical work and adding them to maintenance lists or work and inspection lists,
+- Taking into account CDCCL and EWIS procedure guidelines and inspections, if published.
+
+#### **Maintenance Work Stages and Recording**
+
+<div class="joplin-table-wrapper"><table><tbody><tr><th><p><strong>Work Stage</strong></p></th><th><p><strong>Performer</strong></p></th><th><p><strong>Recording Actions</strong></p></th></tr><tr><td><p>Maintenance</p><p>Planning</p></td><td><p>- HTA / under HTA guidance</p></td><td><p>- More details in the previous paragraph (2.13.3).</p></td></tr><tr><td><p>Aircraft Receipt</p></td><td><ul><li>HTA or appointed technician</li><li>Operator representative</li></ul></td><td><ul><li>Check work documents prepared in the planning phase</li><li>Perform incoming inspection on the aircraft and record additional observations</li><li>Ensure agreement on the content and coverage of the work order</li></ul></td></tr><tr><td><p>Maintenance Work</p></td><td><ul><li>HTA</li><li>Mechanic/Technician</li></ul></td><td><ul><li>Sign off completed work on maintenance/ work and inspection lists</li><li>Record spare parts used in the work on the spare parts list</li></ul></td></tr><tr><td><p>Inspections</p></td><td><p>- HTA</p></td><td><ul><li>Inspect and verify dual sign-off points</li><li>Perform additional inspections and sign-offs for critical work</li><li>Perform zone inspections (2.25)</li></ul></td></tr><tr><td><p>Discrepancies</p><ul><li>Reporting</li><li>Notification</li></ul></td><td><ul><li>Observer</li><li>HTA</li></ul></td><td><ul><li>Discrepancies and other observations are recorded in maintenance documents and analysed documented into the internal reporting system (2.18)</li><li>A serious discrepancy is reported to the authority, manufacturer, and operator within 72 hours (2.18)</li><li>Other safety observations are handled according to the voluntary</li></ul><p>reporting procedure (2.18)</p></td></tr><tr><td><p>Ground Run</p></td><td><ul><li>Appointed ground run operator</li><li>HTA or appointed technician</li></ul></td><td><p>- Record ground run values and adjustments made in the ground run report or work and inspection list</p></td></tr><tr><td><p>Test Flight</p></td><td><ul><li>Test pilot</li><li>HTA or appointed technician</li></ul></td><td><ul><li>Record results in the test flight report (if necessary)</li><li>Perform work and inspections caused by the test flight</li></ul></td></tr><tr><td><p>Airworthiness Determination</p></td><td><p>- HTA</p></td><td><ul><li>Perform final inspection of the aircraft/equipment</li><li>Check maintenance documents and their entries</li><li>Complete the technical log and its maintenance and equipment cards</li><li>Obtain operator approval for deferred work</li></ul></td></tr><tr><td><p>Certificate of Release to Service and Aircraft Handover</p></td><td><ul><li>HTA</li><li>Operator representative</li></ul></td><td><ul><li>Determine the completion status of the work order</li><li>Process additional work and deferred work</li><li>Handle discrepancy observations and their reporting</li><li>Determine the aircraft's airworthiness status</li><li>Compile and number the maintenance document package</li><li>Issue the certificate of release to service</li></ul></td></tr><tr><td><p>Maintenance Data Distribution and Archiving</p></td><td><p>- HTA</p></td><td><ul><li>Archive maintenance documents</li><li>Deliver maintenance documents to the CAM organisation (etc.)</li></ul></td></tr><tr><td colspan="3"><p>If a trainee participates in the maintenance, they always work under the supervision of a designated instructor.</p></td></tr></tbody></table></div>
+
+#### **Occasional Work Outside Approved Maintenance Stations**
+
+**Essential Maintenance Work:** If the aircraft is not ferry-flight worthy and an attempt is made to repair the fault on-site, the Technical Manager clarifies the repair conditions at the location, makes a plan for the repair work and the procedures it requires, and reserves the instructions, tools, and personnel required for the repair work, and decides on performing the repair. The same procedure is followed for performing airworthiness directives and maintenance bulletins before the next flight, or in airworthiness assurance cases specifically ordered by the operator.
+
+**Individual Work Stages:** Individual work stages of maintenance, painting, composite, and metal work can be performed outside the maintenance hangar if it is justified from a work or environmental safety perspective and the work quality level can be maintained. The work stage, its performance location, and conditions are recorded in the maintenance station report. The Technical Manager is responsible for the procedure.
+
+### **Maintenance Station Report**
+
+An approval and usage review is performed for every essential maintenance task and individual work stage performed at a temporary or outside an approved maintenance station or space. The review is recorded in a maintenance station report, which is archived. The Technical Manager is responsible for the procedure.
+
+## **CONTROL OF TECHNICAL RECORDS**
+
+Before issuing the certificate of release to service, the certifying staff must ensure that all maintenance actions for that maintenance have been completed and recorded in the maintenance documents. Upon completion of maintenance, an archive package is compiled from the maintenance documents, the contents (control data) of which are evident from the certificate of release to service or cover sheet; the component airworthiness documents are also attached to the archive package. Non-retainable maintenance documents are destroyed.
+
+Maintenance documents are handed over or sent to the operator's CAM organisation after maintenance (2.17). Before handover, the maintenance organisation takes written copies or electronic records of the above documents, which are archived in secure archives/databases (2.21).
+
+Written documents are stored in a locked metal cabinet in machine-specific folders in the technical office. The Technical Manager is responsible for the proper storage of the technical records and that they are protected from damage, alteration, and theft.
+
+Maintenance document files are retained for at least **three years** from the date the aircraft or its part left the maintenance organisation certified as airworthy.
+
+Replacement of a lost document is handled case-by-case according to NAA instructions.
+
+## **REPAIR OR DEFERRAL OF DEFECTS FOUND DURING MAINTENANCE**
+
+Detected defects are recorded on the work and inspection list and attempts are made to repair them during that maintenance. If repair is not possible for some reason, its deferral is handled as follows:
+
+### **Defect Affecting Airworthiness**
+
+A defect affecting airworthiness must be repaired before the next flight. The keys and technical log of an aircraft awaiting repair are stored in the maintenance locked facilities.
+
+### **Defect with Limited Impact on Airworthiness**
+
+The defect can be deferred according to the operator's CAME procedures. The deferred defect is recorded in the maintenance documents' certificate of release to service and the technical log's deferred defects page (etc.), furnished with an MEL reference or other approved deferral basis. If CAME and MEL instructions are not available, the deferral is performed if necessary according to the TC holder's maintenance instructions and minimum equipment requirements. In all cases, any operational and repair time limitations are recorded in the technical log.
+
+A possible ferry flight can be made if permitted by the MEL or minimum equipment requirements, or if the above is not possible, then according to the operator's CAME procedures or with NAA permission.
+
+When a deferred defect is repaired, a certificate of release to service is issued for the work, and the deferral is signed off as removed on the "deferred defect" page (etc.) or in the technical log.
+
+### **Defect Not Affecting Airworthiness**
+
+Deferral can be made with the operator's permission and is done according to CAME (or TC holder) procedures.
+
+### **Recordings and Control**
+
+The deferral is made by the aircraft type HTA; the procedure with references is recorded in the deferral decision. Deferred defects are recorded on the certificate of release to service and discussed with the maintenance recipient during maintenance handover. The combined effect of the deferred defect or deferred defects is assessed in the certificate of release to service procedure. A certificate of release to service is not issued if it is suspected that the defect/defects jeopardise flight safety. The operator is responsible for the control and follow-up actions of the deferred defect.
+
+## **PROCEDURES FOR ISSUING CERTIFICATES OF RELEASE TO SERVICE**
+
+#### **Issuing a Certificate of Release to Service for Aircraft**
+
+Before issuing the certificate of release to service, the certifying staff must ensure that the maintenance organisation has performed the maintenance in accordance with its manual procedures and that the aircraft is airworthy to the extent required by the work order and maintenance requirements. The maintenance documents are checked and compiled into a maintenance package before being issued as the certificate of release to service. A certificate of release to service is not issued if it is suspected that the aircraft is not airworthy.
+
+When performing base maintenance for complex motor-powered aircraft according to section 1.9.2, only authorised maintenance personnel with appropriate qualification for that aircraft type and a C-class rating in the AML for that aircraft type can act as certifying staff.
+
+### **The certificate of release to service contains the following statement:**
+
+"Certifies that the work specified, except as otherwise specified, was carried out in accordance with EASA Part-145 and in respect to that work the aircraft/aircraft component is considered ready for release to service."
+
+The aircraft's certificate of release to service is issued on the log page of the aircraft's technical log or technical log and on the work documents' certificate of release to service, and for OPS operators also in the technical log's "maintenance statement" section. Notwithstanding the foregoing, for version changes and frequently recurring inspections, the certificate of release to service can be issued solely on the log page. Parallel certificates of release to service are issued by the same person.
+
+The certificate of release to service records the maintenance performer's identification details, date, and flight time, as well as a reference to the manufacturer's instruction or the aircraft's maintenance programme. For extensive maintenance, a summary description of that maintenance and a reference to the work number suffice. The certificate of release to service issued on the log page is recorded in the place reserved for it (or for maintenance entries).
+
+The identification details on the certificate of release to service must include the company name, approval number, and the HTA's sign-off. The certifying staff must use their full signature and the maintenance organisation's internal authorisation number or stamp when signing the certificate.
+
+### **Certificate of Release to Service for Interrupted Maintenance**
+
+If operator-ordered maintenance cannot/cannot be completed due to spare parts shortage, stand and maintenance time expiry, incomplete ground run/flight, or essential flight task, the maintenance organisation can issue a certificate of release to service for incomplete maintenance under the following conditions:
+- There is written operator approval for the deferred parts of the maintenance,
+- Deferral is made according to the MEL and maintenance programme or with NAA permission obtained by the operator,
+- The HTA is satisfied that the said deferral does not jeopardise the aircraft's airworthiness,
+- The deferral with its limitations and deadlines is recorded on the certificate of release to service and in the control data.
+
+**Temporary Certificate of Release to Service:** If an aircraft would have to be left somewhere other than the usual maintenance station due to a missing spare part and a serviceable spare part with an appropriate certificate of release to service is not available. In this case, a temporary certificate of release to service can be issued for the aircraft, even if a serviceable spare part is installed on the aircraft but does not have an appropriate certificate of release to service. There must be written operator consent for this procedure. The spare part can be used until return to the home base, but for a maximum of 30 flight hours.
+
+**Limited HTA Authorisation:** The aircraft commander or flight mechanic can issue a certificate of release to service for airworthiness directives that are performed recurrently in connection with PFI inspections and the directive specifically states that the flight crew may perform the required actions. The HTA authorisation procedure is presented in section 3.4.1.
+
+**One-Time HTA Authorisation:** If an aircraft has unexpectedly had to remain in a location due to a fault where there are no approved certifying staff, the contract maintenance organisation can grant a one-time HTA authorisation to a licensed mechanic with a corresponding type approval according to the procedures in section 3.4.1. The grant is notified to the NAA within 7 days. The maintenance organisation checks the work done on the above basis when the aircraft arrives at the maintenance station.
+
+#### **Issuing a Certificate of Release to Service for Parts, Equipment or Components**
+
+When a loose part/equipment/component is maintained or removed (see 2.16.3) in a serviceable condition from an aircraft (or its part assembly) and handed over for installation by another maintenance organisation, the certificate of release to service is issued on an EASA Form 1.
+
+If the above part/equipment/component is handed over to own stock, the certificate of release to service can be issued in a green tag.
+
+For auxiliary equipment maintained in connection with aircraft maintenance, a separate certificate of release to service is not issued if it can be maintained according to the aircraft manufacturer's maintenance instructions. Separate auxiliary equipment maintenance receives its own certificate of release to service within the equipment authorisations.
+
+The Technical Manager is responsible for the use, record-keeping, and storage of EASA Form 1 forms.
+
+#### **Serviceable Removed Parts and Equipment**
+
+The maintenance organisation can issue a certificate of release to service in accordance with Part-145 requirements for a part, equipment, or component removed in a serviceable condition from a maintained aircraft or part assembly if:
+- The maintenance organisation has the right to remove and install the said part, equipment, or component,
+- The aircraft's last use was less than 6 months ago or the part has been stored according to TCH instructions,
+- No corrosion, leaks, or damage were found in a general inspection according to TCH instructions,
+- From the aircraft's documents, it can be verified that the part (etc.) has not been in an accident, incident, or lightning strike that could have affected its airworthiness,
+- No fault has been reported in the aircraft's deferred defects or from the last flight that might be due to the said part (etc.), or the reported fault has been definitively traced to another item,
+- The maintenance and modification status can be ascertained and the data does not limit airworthiness.
+
+The following is recorded on the part, equipment, or component's certificate of release to service and maintenance documents:
+- From where and at what operating time it was removed from the aircraft or a larger assembly,
+- The maintenance is recorded with the notation INSPECTED, if no more extensive maintenance is performed,
+- Maintenance requirement references and control basis data,
+- Data and limitations affecting airworthiness and storage.
+
+## **MAINTENANCE DOCUMENTATION PROVIDED TO THE OPERATOR**
+
+After maintenance, the following are handed over or sent to the aircraft's CAM organisation (or operator):
+- Original copies of the certificate of release to service, work order, work and inspection list, spare parts list, and approved repair and modification documents,
+- Original copies of the installed equipment's airworthiness documents, and
+- Other maintenance documents specifically requested by the operator.
+
+Before handover, the maintenance organisation takes written copies or electronic records of the above documents, which are archived in secure archives/databases.
+
+If separately agreed with the operator, the above maintenance documents may be archived by the maintenance provider. The operator's maintenance documents remaining in the maintenance provider's archive are the operator's property and available for use. If the archiving agreement expires, the maintenance documents are delivered to the operator or his designated CAM organisation.
+
+If the maintenance organisation ceases operations, it delivers the aircraft's maintenance records for the last three years to the aircraft owner or stores them in a manner approved by the NAA.
+
+## **REPORTING OF DEFECTS AFFECTING AIRWORTHINESS**
+
+### **Internal Reporting System**
+
+All defects and maintenance observations that are an impediment to airworthiness and jeopardise flight safety are reported, analysed, and assessed as part of the maintenance organisation's safety and quality activities.
+
+Any person in the organisation can report a defect observation. In the analysis of the observation, its risks, cause-and-effect relationships, and significance to maintenance activities and airworthiness are investigated. The analysis is performed so that necessary reports can be made if necessary within 72 hours. The Technical Manager is responsible for the procedure.
+
+The impact of the discrepancy observation on own operations and equipment, as well as possible follow-up actions, are assessed in the safety meeting (more details in 3.1.2.d). The assessment also addresses how the hazard factor can be prevented or its possible recurrence is reliably detected.
+
+The organisation's management ensures that maintenance personnel can freely and openly make observation reports and participate in their processing without fear of punitive measures. Additionally, it is ensured that personnel receive information on all reported observations and the related actions and feedback.
+
+### **Notifications to Aviation Authorities and TC Holder**
+
+If a fault or malfunction seriously jeopardising flight safety is detected in the above procedure or during maintenance, it is reported to the NAA, the state of registry, and the aircraft/part TC holder within 72 hours of the person or organisation detecting the reportable condition matter. Serious faults or malfunctions mean, in this context, the discrepancies described in Annexes I and II of EU Regulation 376/2014. At its discretion, the organisation may also report other risks or observations jeopardising flight safety. Copies are taken of the notification for feedback follow-up. Feedback is communicated to the discrepancy observer.
+
+### **Voluntary Reporting to the Aviation Authority**
+
+The organisation is also committed to voluntary safety observation reporting in accordance with EU Regulation 376/2014. In the analysis of faults and maintenance observations (2.18), the impact of the fault observation on **actual or potential risk to the safety of aviation operations** is also addressed. Risk observation and, if necessary, analysis covers the entire maintenance activity. The above safety review is performed in the maintenance closing meeting and recorded in the maintenance documents.
+
+Safety risk observations, which are not reported under the serious procedure, are collected and processed documented in the monthly maintenance meetings, where follow-up actions and reporting to the NAA are decided. The safety report is made using a form published by EASA or the NAA.
+
+All reports contain at least the following information:
+- The organisation's name and approval number,
+- Identification details of the aircraft and/or component,
+- Essential maintenance control data of the report subject,
+- Observations made and analysis results,
+- If necessary, additional information clarifying the fault observation
+
+### **Notifications to the Operator**
+
+Copies of fault reports made to the aviation authority (etc.) are forwarded to the aircraft owner, operator, or CAM organisation. A financially significant fault observation is reported to the operator before repair. Additionally, the operator receives information on all detected faults during maintenance handover and in writing in the maintenance documents, which also shows their repair (or deferral).
+
+### **Responsibilities**
+
+The Technical Manager is responsible for the internal reporting system and procedures, as well as personnel training.
+
+## **RETURN OF UNSERVICEABLE AIRCRAFT PARTS TO STOCK**
+
+An unserviceable part removed from an aircraft is given a serviceability classification (2.3) and attached with its corresponding tag, which follows it until repair or scrapping. After maintenance recording, the part is transferred to the storage corresponding to its status for further action (sending for repair or scrapping).
+
+## **RETURN OF UNSERVICEABLE PARTS TO EXTERNAL CONTRACT PARTNERS**
+
+After maintenance, unserviceable parts are returned to external contract partners with an appropriate tag, showing the serviceability classification according to section 2.3.1. Beyond repair parts are mutilated according to section 2.3.5.
+
+## **CONTROL OF ELECTRONIC MAINTENANCE RECORDS**
+
+Maintenance records are archived in secure databases in the company's cloud service. The records are continuously backed up, and deleted files can be restored for 90 days. Access to the databases is managed with user rights granted by the Quality Manager. He also monitors that electronic records are protected from damage, theft, and falsification.
+
+## **COMPARISON OF WORKFORCE RESOURCES AND MAINTENANCE PLAN**
+
+Based on annual maintenance order information received from the maintenance organisation's customers and otherwise anticipated, the Technical Manager prepares a maintenance plan, for the implementation of which sufficient workforce resources are allocated (2.28). The work and maintenance personnel availability according to the maintenance plan are presented in an annual calendar-based maintenance and resource plan. The plan is refined based on customers' advance work orders.
+
+Operational workforce utilisation planning is done according to current maintenance tasks and other duties. Workforce resources (+25%) are allocated based on data published by manufacturers and/or experience-based. Usage planning also takes into account work supporting maintenance activities (such as administration, training, maintenance, and customer service tasks).
+
+Through proactive maintenance and resource planning and comparison, it is ensured that the organisation has a sufficient number of personnel available to perform the intended work. Personnel utilisation planning also considers the need for support staff. The aim is that maintenance work can be performed with the permanent workforce. Possible overload situations are handled by deferring work, overtime, or using temporary labour. Overload cases are discussed in quality meetings.
+
+Maintenance and resource plans are updated as far as possible 3 months in advance, and plan implementation is recorded.
+
+The Technical Manager is responsible for the procedure.
+
+## **CONTROL OF CRITICAL MAINTENANCE TASKS**
+
+### **Critical Task of Repetitive Error**
+
+A critical task arises when the same person's repetitive maintenance work affects or impacts more than one system and a repetitive error in that work could jeopardise flight safety.
+
+The emergence of critical tasks is aimed to be prevented by maintenance planning and appropriate distribution of tasks (i.e., that the said work is done by different persons). If the above is not possible, an additional inspection is performed for those task performances when all repetitive work stages have been completed.
+
+An additional sign-off point is added to maintenance lists/cards or work and inspection lists if a critical task situation is anticipated or identified. The same is done if only one person is available to perform similar tasks. The sign-off point is recorded with a stamp or additional notation (RII / Insp 1 / Insp 2). (RII = Required Inspection Item)
+
+In addition, the organisation has defined the following maintenance situations as permanently critical tasks, for which the above additional inspection is always performed:
+- If the maintenance work has been interrupted and other work has been performed in the meantime on that maintenance item by other workers.
+- If the disassembly and assembly of the maintenance item are performed by different persons, and the relevant persons cannot exchange information at the maintenance item.
+
+**Critical maintenance tasks from a flight safety perspective (Critical maintenance tasks):**
+
+These maintenance tasks affect systems where an error or malfunction can lead to compromised safety. Such maintenance tasks are considered critical tasks, for which an additional inspection by an independent inspector must be performed after task completion. The additional inspection point is recorded with a stamp or additional notation (RII / Insp 1 / Insp 2) on maintenance lists/cards during work planning or whenever such a task situation is identified.
+
+Critical maintenance tasks are:
+- Work on control systems, such as installation, assembly, and adjustments when parts have been removed/installed from the said systems.
+- Engine and propeller installation and work affecting the operation of these components, such as part removal/installation or calibration/adjustment.
+
+In addition, maintenance tasks identified as critical in maintenance error analyses or similar observations, such as in the aviation authority's _Occurrence Reporting System_ printouts, type certificate holder's maintenance bulletins, accident reports, audit findings, operational experience, and training feedback, can be designated to this procedure.
+
+The independent inspection is an additional inspection that verifies:
+- Removed parts are correctly installed
+- The system operates freely throughout its entire operating range
+- Correct cable tension
+- Correct operation of the control system, e.g., movement directions
+- Correct interaction of control systems throughout their entire operating range
+- Software version and suitability for the specific aircraft
+
+The independent inspection is performed after the HTA who approved the critical work has signed off the work as completed.
+
+An aircraft type HTA or a person approved by the Technical Manager for this task can act as an independent inspector. In exceptional cases, if no qualified independent inspector is available or reasonably obtainable, the HTA who performed and signed off the work can perform the said additional inspection (re-inspection). However, the additional inspection is always performed as a separate work stage.
+
+### **Zone Inspection**
+
+After work completion, the zone inspection performer ensures that no critical work stage has been left unmarked/unperformed/unsigned and that they have been performed appropriately. If errors or deficiencies are found, they are corrected and reported as a quality observation according to section 2.25.
+
+The Technical Manager is responsible for the above procedures in their entirety, their training, and use in maintenance tasks.
+
+## **SPECIAL MAINTENANCE AND MANUFACTURING METHODS**
+
+### **Non-Destructive Testing**
+
+The maintenance organisation can perform penetrant dye inspections based on colour contrast, borescope inspections, and composite structure tap tests on aircraft within its scope of work. Inspections are performed according to the manufacturer's instructions and/or a work instruction prepared by the organisation. The inspection can be performed or supervised by a task-qualified (3.11) person.
+
+The use of the method is limited to work according to maintenance instructions, maintenance bulletins, and airworthiness directives, but such that the maintenance organisation does not perform non-destructive tests that require from the performer qualifications according to a standard approved by EASA (Part-145.A.30f). If necessary, the above work is procured from approved suppliers.
+
+### **Weighing**
+
+Weighing is performed according to TC holder instructions and/or a work instruction prepared by the maintenance organisation. Weighing results are recorded on a weighing report prepared by the maintenance organisation. The HTA is responsible for the weighing task (incl. completing documents).
+
+### **Ground Runs**
+
+Ground runs are performed according to the aircraft manufacturer's and/or maintenance organisation's prepared instructions/requirements. Ground run results are recorded on ground run lists.
+
+Aircraft ground runs are performed by a type mechanic with an internal ground run qualification (3.11) or a pilot appointed by the operator together with a mechanic.
+
+## **METHODS FOR OBSERVATION AND CORRECTION OF MAINTENANCE ERRORS**
+
+According to the organisation's quality policy, every maintenance person is obliged to report a maintenance error they have made or observed. A quality report is prepared from the error, and the Technical Manager decides on follow-up actions.
+
+To detect maintenance errors, zone inspections have been included in scheduled maintenance, which are performed on the object at the work completion stage of that maintenance area. Zone inspections are recorded in the maintenance records.
+
+Aircraft zone inspection subjects are airframe, landing gear, engine 1, engine 2, propeller 1, propeller 2, cockpit, cabin, controls, and additional equipment.
+
+If the zone inspection performer detects a maintenance error that may cause a fault or malfunction jeopardising the aircraft's safety, in addition to correction, they prepare a quality report about it. The same is done if a similar maintenance error is detected in some other context (such as when performing dual inspections (3.7), critical work inspections (2.23), or certificate of release to service issuance inspections (2.13.4 and 2.16.1). All the above observations are reported immediately to the Technical Manager, who is responsible for immediate corrective actions (including preventing recurrence).
+
+The above quality reports are also processed in the quality meeting, where the impact of each observation on operations and the required follow-up actions are assessed. The assessment takes into account previous experiences with maintenance errors, prepared quality reports, and discrepancy reports with their feedback. The assessment results are used as observation material in quality and human factors training. The Quality Manager is responsible for the procedure.
+
+## **SHIFT/ TASK HANDOVER PROCEDURES**
+
+The organisation does not perform shift work.
+
+In task handovers, it is personally ensured that information essential for the continuity or completion of maintenance is exchanged at the maintenance item. Essential information includes, e.g., what and why is being done, what is the work stage and what has been the work method, intermediate what is planned to be done, availability of spare parts and special tools, and schedule.
+
+Task interruption or handover is recorded on the maintenance list or work and inspection list. If the work continuer cannot consult the work initiator at the maintenance item, an additional inspection is performed on the maintenance item according to section 2.23 Control of Critical Tasks.
+
+## **REPORTING OF INACCURACIES OR ERRORS IN MAINTENANCE DATA**
+
+If an error, inaccuracy, or lack of clarity is detected in maintenance data, it is handled as a safety observation and a quality report is prepared from it, which is given to the Quality Manager for information. At the same time, it is ensured that the detected error (etc.) in the maintenance data with its preventive measures is brought to the attention of the organisation's personnel. Observations are processed and assessed in the quality meeting (3.1.2.d), and a confirmed maintenance data error (etc.) with background information is reported to the TC/STC holder. Feedback is requested from the above report, which, upon receipt, is presented to the error (etc.) observer. The Technical Manager is responsible for the procedure.
+
+## **PRODUCTION PLANNING METHODS**
+
+Production planning is based on annual maintenance plans received from contract customers for the aircraft fleet, which are based on aircraft utilisation and flight plans. The work demand of other customers is anticipated based on experience. Based on the above data, a maintenance plan for the maintenance organisation is compiled, for the implementation of which sufficient workforce resources are allocated. If more work orders come than anticipated, resources are increased accordingly.
+
+### **Maintenance activities and human resource utilisation are planned with the following procedures**
+
+- Annually:
+    - A maintenance plan is prepared according to the scope and timing of anticipated maintenance tasks,
+    - Personnel sufficiency and utilisation principles are confirmed at the annual level,
+    - The sufficiency and currency of maintenance capabilities are checked,
+    - Plans are updated if maintenance requirements, responsibilities, or contracts change.
+- Monthly:
+    - Maintenance plans are updated for the next three months,
+    - Maintenance capabilities required by work orders are updated,
+    - Resource sufficiency for performing anticipated work orders is confirmed,
+    - Other use of resources is planned (incl. obligations of quality and training plans),
+    - The progress of corrective actions for quality discrepancies is checked,
+    - New quality reports with their follow-up actions are processed.
+- Weekly:
+    - Decisions are made on the performance of urgent tasks,
+    - The performance order of individual maintenance and other tasks is decided within the framework of available resources, taking into account the limitations of personnel's human performance capacity.
+
+The maintenance and human resource plan is prepared and maintained according to section 2.22. The Technical Manager is responsible for production planning.
+
+# **PART L2: ADDITIONAL PROCEDURES FOR LINE MAINTENANCE**
+
+**Principles of Line Maintenance:**
+
+The line maintenance stations approved for use by the organisation (1.8.2 and 5.3) are manned for the duration of the line maintenance task. The maintenance activity requirements are equivalent to those in base maintenance. Permanent line maintenance stations are equipped with standard tools and consumables and general maintenance equipment (e.g., work platforms and object lighting). Temporary line maintenance stations are equipped with the above equipment for the duration of the activity. Special tools and maintenance literature are brought from the maintenance hangar in the scope required by the maintenance.
+
+## **L2.1 CONTROL OF AIRCRAFT PARTS, EQUIPMENT, TOOLS, SUPPLIES, ETC.**
+
+The tools and equipment of the line maintenance station are in the maintenance hangar's records with a location mention. The quantity and condition of equipment and tools are checked in connection with maintenance using a record-keeping list specific to the maintenance station. Consumable deficiencies are replenished and unserviceable tools are replaced without delay. Tools and consumables are stored in locked rooms or cabinets. Parts and equipment are not stored at the line maintenance station (rely on the maintenance hangar's stock). Exchange parts and equipment are packaged and stored appropriately, and their stock record-keeping is updated upon return to the maintenance hangar.
+
+## **L2.2 PROCEDURES RELATED TO REFUELLING, DE-ICING, ETC. IN LINE MAINTENANCE**
+
+Refuelling and de-icing are not performed (excluding refuelling related to the implementation of maintenance, which is performed according to the aircraft operator's quality criteria and methods).
+
+## **L2.3 MONITORING OF DEFECTS AND RECURRING DEFECTS IN LINE MAINTENANCE**
+
+Monitoring of defects and recurring defects is performed according to base maintenance procedures (no separate record-keeping for these matters is kept at the line maintenance station). Maintenance documents with fault information are handed over to the operator also according to base maintenance procedures. Such monitoring is performed if necessary based on all maintenance and operational observations.
+
+## **L2.4 PROCEDURE FOR COMPLETING THE TECHNICAL LOG IN LINE MAINTENANCE**
+
+Performed according to base maintenance procedures.
+
+## **L2.5 PROCEDURES FOR PARTS UNDER POOL AGREEMENTS AND BORROWED PARTS**
+
+Not applicable.
+
+## **L2.6 CONTROL OF UNSERVICEABLE PARTS/EQUIPMENT REMOVED FROM AIRCRAFT**
+
+Unserviceable parts and equipment removed from the aircraft are immediately equipped with identification (tags) according to base maintenance procedures (MOE 2.3.1). At the same time, necessary other documents are prepared and packaged appropriately for transport to the maintenance hangar. After return to the maintenance hangar, the said parts and equipment are taken to the stock for further action.
+
+## **L2.7 CONTROL OF CRITICAL TASKS AND ERROR CORRECTION PROCEDURES**
+
+Performed according to base maintenance procedures (see section 2.23 and 2.25).
+
+# **PART 3: QUALITY PROCEDURES**
+
+## **QUALITY SYSTEM**
+
+#### **Quality Assurance**
+
+The framework for quality assurance consists of recurrent audits and quality inspections and the corrective, preventive, and improvement actions they produce. Additionally, every person in the organisation is obliged to report any quality problem they observe. The second part of the quality management system is the management monitoring and feedback system (more details in 3.1.4).
+
+Audit means a procedure whose purpose is to independently monitor compliance with standards and requirements and the adequacy of procedures to ensure that the procedures used promote good maintenance practice and maintain the airworthiness of aircraft and their equipment/parts. The independent audit must provide an unbiased picture of the entire organisation's operations.
+
+Quality inspection (spot-check audit) means the examination of a defined task, maintenance work, or document, etc., to determine that when performing the task, appropriate requirements are followed and the required quality level or its prerequisites are achieved. The acceptability requirement for the inspection is given in maintenance instructions or manuals or defined case-by-case.
+
+Quality observation is the continuous critical observation by every person in the organisation of work, activities, equipment, and conditions to notice and intervene in quality problems or unsatisfactory performance.
+
+#### **Schedules**
+
+- The planned performance times for audits (procedures, product lines, and line maintenance) are presented in the quality plan. The planning period is one calendar year. The Quality Manager prepares the plan, and it is approved in the management review meeting. If the plan cannot be followed, the matter is discussed in the monthly maintenance meeting, where an alternative time or procedure is agreed. The Quality Manager is responsible for updating the plan and the agreed actions. If the audit interval for some area is exceeded, the organisation correspondingly restricts the scope of work for that area until the approved audit has been performed.
+- Quality inspections are performed according to their own annual programme and if necessary. Inspections are performed by the Quality Manager or a person appointed by him. Each inspection is documented, and any observed discrepancy is analysed and reported.
+
+If the analysis of inspection findings or quality discrepancies identifies an actual or potential risk to aviation safety, the matter is processed documented in the quality meeting. The meeting decides on the follow-up actions for the safety observation or discrepancy and reporting to the NAA. Reporting is done in accordance with the voluntary reporting of EU Regulation 376/2014. The report is made using a form published by EASA or the NAA.
+
+- The monthly maintenance meeting (or quality meeting) discusses all current quality matters such as the implementation of the quality plan, quality and safety observations, and quality and discrepancy reports with their follow-up actions. The meeting also discusses feedback, reports, and follow-up actions for faults jeopardising flight safety and impeding airworthiness (2.18), maintenance errors (2.25), and maintenance data errors (2.27), as well as other arising safety matters.
+
+The monthly maintenance meeting (or quality meeting) is arranged as necessary, but at least every 1 - 2 months. The Quality Manager is responsible for arranging the meeting. The organisation's post holders and persons specifically invited by them participate in the quality meetings. The meeting can also be arranged in cooperation with the company's Part-CAMO organisation.
+
+- Management review is performed annually, and the review meeting is held annually in January (or additionally if necessary). New annual plans are also approved in the review meeting.
+
+#### **Reporting Procedures**
+
+### **Quality Report**
+
+A quality report is prepared from a quality inspection, quality observation, safety risk observation, customer feedback, change proposal, or similar. The Quality Manager is responsible for the processing, monitoring of actions, and statistics of the reports. The Technical Manager is responsible for the corrective actions required by the reports. The handling of quality problems is done according to the principles of discrepancy analysis in 3.3.2.
+
+### **Audit Reporting**
+
+Audit results are recorded in the audit minutes. A discrepancy report is prepared for a quality discrepancy. An audit report is prepared from the audit, to which the audit minutes and discrepancy reports are attached.
+
+### **Reporting Forms**
+
+Quality and audit activities are reported on forms or in free format. Standard forms are the quality report, discrepancy report, procedure audit

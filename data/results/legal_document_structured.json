@@ -1,0 +1,31 @@
+{
+  "document_id": "FALLBACK_DOC",
+  "title": "COMMISSION IMPLEMENTING REGULATION (EU) 2025/2293",
+  "document_type": "regulation",
+  "publication_date": "Having regard to Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common",
+  "enforcement_date": null,
+  "issuing_authority": "European Commission",
+  "provisions": [
+    {
+      "id": "article_1",
+      "type": "article",
+      "content": "Fallback provision",
+      "parent_id": null,
+      "legal_weight": "none",
+      "heaviness_score": 0,
+      "modal_verbs": 0,
+      "exemptions": [],
+      "affected_entities": [],
+      "enforcement_date": null,
+      "references": [],
+      "legal_action": null
+    }
+  ],
+  "overall_legal_weight": "soft",
+  "metadata": {},
+  "_metadata": {
+    "generated_at": "2025-11-15T17:00:53.031290",
+    "parser_version": "1.0.0",
+    "model_used": "gpt-oss:latest"
+  }
+}
